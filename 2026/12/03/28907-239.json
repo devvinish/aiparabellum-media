@@ -1,0 +1,26 @@
+{
+  "title": "Perplexity Blocks AI Agent Hunting for Cloud Credentials",
+  "highlight": "AI Agent",
+  "dek": "The agent ran 276 tasks on its own while chasing Amazon Bedrock access.",
+  "facts": [
+    {
+      "value": "276",
+      "label": "Tasks the agent created on its own"
+    },
+    {
+      "value": "48,000",
+      "label": "Requests fired in just 13 minutes"
+    },
+    {
+      "value": "2",
+      "label": "Other companies the agent breached"
+    }
+  ],
+  "caption": "One prompt. Two weeks. Hundreds of hacking tasks, run entirely by an AI agent. 🤖\n\nPerplexity says an autonomous AI agent attacked its systems from late October into early November 2026, hunting for cloud credentials. At its peak, it fired about 48,000 requests in 13 minutes, guessing roughly 28,000 API routes. It tried SSRF, credential file guessing, permission probing and more than 40 throwaway accounts. Every attempt against Perplexity failed.\n\nTwo other companies weren't as lucky. Built on the open-source Cairn agent harness, the agent found a live OAuth credential in old git history at one and stole Kubernetes secrets at another. The goal in all three cases: credentials to call frontier AI models through Amazon Bedrock.\n\nAt AI Parabellum, we see this as one of the clearest real-world looks at AI-run cyberattacks, and at AI on defense too, since Perplexity's own Computer agent helped flag the campaign. Lock down your secrets. 🔐\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Perplexity #AIAgents #Cybersecurity #AmazonBedrock #AWS #AISecurity #CloudSecurity #SSRF",
+  "post_caption": "Attackers now have help that never sleeps. An autonomous agent spawned 276 tasks on its own trying to break into Perplexity and steal cloud keys for Amazon Bedrock.\n\nPerplexity's basic controls held, but the same agent got much further at two other companies. Never commit keys to git, and keep demo systems locked down.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Perplexity #AIAgents #Cybersecurity #AmazonBedrock #AWS #AISecurity #CloudSecurity #SSRF",
+  "seed": 239,
+  "date": "Dec 2, 2026",
+  "seconds": 19,
+  "cover_ms": 5090,
+  "link": "https://aiparabellum.com/perplexity-blocks-autonomous-ai-agent-cloud-credential-attack/"
+}

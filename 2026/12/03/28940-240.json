@@ -1,0 +1,26 @@
+{
+  "title": "OpenAI Hit With UN Human Rights Complaint Over AI Emissions",
+  "highlight": "UN Human Rights",
+  "dek": "Two advocacy groups want UN experts to press OpenAI on its carbon footprint.",
+  "facts": [
+    {
+      "value": "115M+ t",
+      "label": "Estimated CO2e from OpenAI, 2026-2030"
+    },
+    {
+      "value": "Dec 2",
+      "label": "Date the complaint was filed"
+    },
+    {
+      "value": "2",
+      "label": "Groups behind it: ClientEarth, Leitmotiv"
+    }
+  ],
+  "caption": "The first public UN human rights complaint against an AI company is about climate change, and it targets OpenAI. 🌍\n\nUK legal group ClientEarth and Dutch tech policy group Leitmotiv filed it with the Special Procedures of the UN Human Rights Council. They say the ChatGPT maker is racing to build huge data centers while sharing almost nothing about its carbon footprint. Leitmotiv's own estimate puts OpenAI's emissions at more than 115 million metric tons of CO2 equivalent from 2026 to 2030, about what Norway and Ireland emit together in a year. That figure comes from the critics, not OpenAI.\n\nThis isn't a lawsuit, and there's no fine. But if UN experts act, OpenAI could get a public letter asking it to explain. OpenAI says it backs clean energy and plans more transparency, yet it hasn't published its emissions numbers.\n\nWe're following how AI's energy use is becoming a human rights and climate issue here at AI Parabellum. Should AI companies be required to publish their emissions?\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #ChatGPT #ClimateChange #DataCenters #AIEmissions #UnitedNations #HumanRights #ClientEarth",
+  "post_caption": "How much carbon does the biggest name in AI actually produce? A new complaint at the UN wants OpenAI to answer that publicly.\n\nClientEarth and Leitmotiv estimate OpenAI's data centers and chips could add over 115 million tons of CO2e by 2030. OpenAI says it takes its climate impact seriously but has not shared its own figures yet. ⚡\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #ChatGPT #ClimateChange #DataCenters #AIEmissions #UnitedNations #HumanRights #ClientEarth",
+  "seed": 240,
+  "date": "Dec 3, 2026",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/openai-un-human-rights-complaint-climate-emissions/"
+}

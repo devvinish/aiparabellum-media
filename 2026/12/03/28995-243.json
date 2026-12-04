@@ -1,0 +1,26 @@
+{
+  "title": "Aikido Security Raises $370M at $4B to Fight AI Hackers",
+  "highlight": "$4B",
+  "dek": "The Belgian startup's AI agents don't just flag bugs, they ship the fixes.",
+  "facts": [
+    {
+      "value": "$370M",
+      "label": "Series C led by PSG Equity"
+    },
+    {
+      "value": "4x",
+      "label": "Valuation jump in about 10 months"
+    },
+    {
+      "value": "200,000+",
+      "label": "Teams now using Aikido's platform"
+    }
+  ],
+  "caption": "Hackers now exploit new bugs within hours. One startup thinks AI should patch them just as fast. 🔐\n\nAikido Security, founded in Ghent, Belgium in 2022, just raised $370 million in a pre-emptive Series C led by PSG Equity, with ADIA, Headline, Macquarie and Teachers' Venture Growth joining in. The deal values Aikido at $4 billion, four times its valuation from about 10 months ago, making it Europe's most valuable private cybersecurity company, according to the startup, ahead of Nord Security's $3 billion.\n\nThe pitch: Aikido's AI agents scan code, cloud and apps, filter out false alarms, then write, test and push the fix to production. Revenue has grown fivefold since its Series B, and customers include Revolut, Deel, Toyota and Lovable. It also launched Noon to protect staff from AI phishing and deepfakes.\n\nWe're following the AI security boom closely at AI Parabellum. The big shift here: finding bugs is getting easy, shipping fixes is the real bottleneck.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #AikidoSecurity #Cybersecurity #AIAgents #AISecurity #StartupFunding #SeriesC #EuropeanTech #DevSecOps",
+  "post_caption": "Finding bugs is no longer the hard part. Getting the fix into production is.\n\nThat's the bet behind Aikido Security's $370M Series C at a $4B valuation. The Belgian company plans to grow from about 400 to 700+ employees in 2027 and build self-healing cloud infrastructure.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #AikidoSecurity #Cybersecurity #AIAgents #AISecurity #StartupFunding #SeriesC #EuropeanTech #DevSecOps",
+  "seed": 243,
+  "date": "Dec 3, 2026",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/aikido-security-raises-370m-4b-valuation/"
+}

@@ -1,0 +1,26 @@
+{
+  "title": "EU Bans AI Nudify Apps, but 9 of 10 Top Sites Still Work",
+  "highlight": "9 of 10",
+  "dek": "An audit found the new AI Act ban is acting like a suggestion so far.",
+  "facts": [
+    {
+      "value": "Dec 2",
+      "label": "Date the nudification app ban took effect"
+    },
+    {
+      "value": "€35M / 7%",
+      "label": "Max fine or share of global turnover"
+    },
+    {
+      "value": "9 of 10",
+      "label": "Top nudifier sites still reachable in EU"
+    }
+  ],
+  "caption": "The EU just banned AI nudify apps. On day one, almost none of them went offline. 🚨\n\nAs of December 2, the EU AI Act makes it illegal to offer AI tools that create sexual images of real people without consent, with fines up to 35 million euros or 7% of global turnover. But researchers Benjamin Shultz and Alexios Mantzarlis found 9 of the 10 most popular nudification sites still reachable from EU countries. Eight still removed clothing from a test image, often with nothing more than a consent checkbox.\n\nEnforcement now falls to national authorities, and some countries like Belgium, Austria and Croatia reportedly haven't even named one yet. AI-generated content labeling rules also kicked in the same day.\n\nWe're tracking how this plays out at AI Parabellum. Should regulators be able to block these sites outright?\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #EUAIAct #Deepfakes #AIRegulation #NudifyApps #EuropeanUnion #OnlineSafety #AIEthics #DigitalRights",
+  "post_caption": "A ban on paper isn't a ban in practice. The EU's new rule against deepfake nudify apps took effect, yet an audit shows most of the biggest sites still work for European users, and eight of them operate from outside the bloc.\n\nMEPs are now pushing national regulators to take these tools offline and find the people behind them.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #EUAIAct #Deepfakes #AIRegulation #NudifyApps #EuropeanUnion #OnlineSafety #AIEthics #DigitalRights",
+  "seed": 231,
+  "date": "Dec 2, 2026",
+  "seconds": 20,
+  "cover_ms": 5740,
+  "link": "https://aiparabellum.com/eu-nudification-app-ban-top-sites-still-accessible/"
+}

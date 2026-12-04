@@ -1,0 +1,26 @@
+{
+  "title": "Subquadratic's Savant Reads 4 Million Tokens in One Prompt",
+  "highlight": "4 Million Tokens",
+  "dek": "A sparse-attention model built for coding agents and massive documents.",
+  "facts": [
+    {
+      "value": "4M",
+      "label": "Token context window, 4x mainstream"
+    },
+    {
+      "value": "$0.10",
+      "label": "Per million input tokens"
+    },
+    {
+      "value": "575x",
+      "label": "Fewer attention ops at 4M tokens"
+    }
+  ],
+  "caption": "What if your AI agent could read your entire codebase in a single request? 🧠\n\nStartup Subquadratic just made Savant generally available, a reasoning model with a 4-million-token context window, about four times what today's biggest mainstream models accept. It runs on Subquadratic Sparse Attention (SSA), which the company says needs 575x fewer operations per attention layer than dense attention at full length. Pricing is $0.10 per million input tokens, so filling the whole window costs about 40 cents before output.\n\nWhy it matters: instead of chunking data for RAG pipelines, coding agents and document-heavy apps could take in everything at once. CEO Alex Whedon claims it's about 20x cheaper than Anthropic's Sonnet at large inputs. It's available via its OpenAI-compatible API, Amazon SageMaker JumpStart and Baseten.\n\nThe benchmarks are company-reported, and time to first token hits about 45 seconds at 4M. We're following independent tests here at AI Parabellum. Would you trust it with your repo?\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Subquadratic #Savant #LongContext #SparseAttention #AIAgents #AICoding #LLM #AmazonSageMaker",
+  "post_caption": "Forget chunking your data. Savant from Subquadratic swallows up to 4 million tokens at once, aimed at AI coding agents, financial filings and giant document piles.\n\nThe company reports a 92.6% RULER score at 4M tokens and pricing of $0.10 input and $0.50 output per million tokens. Independent testing will tell if the claims hold up. ⚡\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Subquadratic #Savant #LongContext #SparseAttention #AIAgents #AICoding #LLM #AmazonSageMaker",
+  "seed": 233,
+  "date": "Dec 2, 2026",
+  "seconds": 19,
+  "cover_ms": 5220,
+  "link": "https://aiparabellum.com/subquadratic-savant-4-million-token-context-model/"
+}

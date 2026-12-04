@@ -1,0 +1,26 @@
+{
+  "title": "Salesforce and OpenAI Launch ChatGPTforce to Run Your CRM in ChatGPT",
+  "highlight": "ChatGPTforce",
+  "dek": "Update Salesforce records by voice and hand ongoing work to OpenAI's dots agents.",
+  "facts": [
+    {
+      "value": "Dec 2, 2026",
+      "label": "ChatGPTforce announced, plugin in beta"
+    },
+    {
+      "value": "1.2B+",
+      "label": "Weekly ChatGPT users Salesforce can reach"
+    },
+    {
+      "value": "13,000+",
+      "label": "Hours a year West Monroe says it saves"
+    }
+  ],
+  "caption": "Your CRM might not need its own tab anymore. 👀\n\nSalesforce and OpenAI just launched ChatGPTforce, putting Salesforce CRM data and workflows straight inside ChatGPT. Sales, marketing and revenue teams can check pipeline, prep for meetings and update records by voice, with live answers pulled from Sales Cloud, Revenue Cloud and Marketing Cloud through Salesforce's new MCP server.\n\nThe bigger shift is agents. OpenAI's dots can now use Salesforce data to keep work moving between chats, like refreshing a meeting briefing when a support issue escalates and flagging it in Slack. Admins control read vs. write access, Salesforce permissions still apply, and users approve every record update on screen.\n\nThe deal also brings a Tableau plugin, a MuleSoft MCP Bridge and Data 360 conversion sharing for ChatGPT ads. We're tracking how AI assistants are becoming the front door to business software here at AI Parabellum. Would you run your pipeline from ChatGPT?\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Salesforce #OpenAI #ChatGPT #ChatGPTforce #CRM #AIAgents #Slack #SalesTech",
+  "post_caption": "After Copilot, ChatGPT is now wired into Salesforce too. ChatGPTforce lets teams talk to their CRM by voice and assign OpenAI dots agents to watch accounts, all inside existing permissions and approvals.\n\nThe core plugin is in beta now, with voice in Slackbot rolling out in early 2027. ⚡\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Salesforce #OpenAI #ChatGPT #ChatGPTforce #CRM #AIAgents #Slack #SalesTech",
+  "seed": 236,
+  "date": "Dec 2, 2026",
+  "seconds": 19,
+  "cover_ms": 5480,
+  "link": "https://aiparabellum.com/salesforce-openai-chatgptforce-crm-inside-chatgpt/"
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Black Forest Labs' FLUX 3.1 Image Generates Pictures in 3 Seconds",
+  "highlight": "3 Seconds",
+  "dek": "The German startup's new model targets retailers and studios at scale.",
+  "facts": [
+    {
+      "value": "~3 sec",
+      "label": "To generate a 1-megapixel image"
+    },
+    {
+      "value": "$0.015",
+      "label": "Per 1 MP image in fast mode"
+    },
+    {
+      "value": "16 MP",
+      "label": "Max resolution, about 4K"
+    }
+  ],
+  "caption": "An AI image in about three seconds, and edits that don't wreck the rest of the picture. ⚡\n\nBlack Forest Labs just launched FLUX 3.1 Image, a new image generation and editing model built for businesses. The company says it creates a 1-megapixel image in roughly 3 seconds and goes up to 16 MP (about 4K) in under 15 seconds. It also claims FLUX 3.1 jumped 14 places over FLUX 3 Image in third-party Elo rankings and now scores above Google's Nano Banana 2.1, though those figures come from the company itself.\n\nThe big story is precise editing: paint a brush mask, describe the change, and only that area moves. Hex color codes, bounding boxes, multiple reference images, style transfer and in-image text translation round it out. Fast mode costs $0.015 per image, quality mode $0.030.\n\nAt AI Parabellum we're watching whether independent tests back up the speed claims, because for e-commerce catalogs and film studios, this could be a serious Midjourney alternative.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #BlackForestLabs #FLUX #FLUX31 #AIImageGeneration #AIImageEditing #GenerativeAI #Ecommerce #NanoBanana",
+  "post_caption": "Online stores and film studios just got a new image tool aimed squarely at them. FLUX 3.1 Image from Black Forest Labs promises 3-second generation, 4K output and mask-based edits that leave everything else untouched.\n\nIt's live now in Image Studio and the BFL API, starting at $0.015 per image. Would you swap your current workflow for it? 🎨\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #BlackForestLabs #FLUX #FLUX31 #AIImageGeneration #AIImageEditing #GenerativeAI #Ecommerce #NanoBanana",
+  "seed": 245,
+  "date": "Dec 3, 2026",
+  "seconds": 19,
+  "cover_ms": 5480,
+  "link": "https://aiparabellum.com/black-forest-labs-flux-3-1-three-second-images/"
+}

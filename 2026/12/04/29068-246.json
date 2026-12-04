@@ -1,0 +1,26 @@
+{
+  "title": "Alibaba drops Qwen4-35B-A3B, its first open Qwen 4 model",
+  "highlight": "Qwen4-35B-A3B",
+  "dek": "A 1M-token multimodal model built to run fast on hardware you already own.",
+  "facts": [
+    {
+      "value": "~3B",
+      "label": "Active parameters per token"
+    },
+    {
+      "value": "1M",
+      "label": "Token context window"
+    },
+    {
+      "value": "Apache-2.0",
+      "label": "Open license for self-hosting"
+    }
+  ],
+  "caption": "A 1 million token AI model that only wakes up about 3B parameters at a time, and you can download it today. 🚀\n\nAlibaba's Qwen team just released Qwen4-35B-A3B, the first open-weight model in the new Qwen 4 family. It's a multimodal mixture-of-experts model that reads text, images and video, uses hybrid Gated DeltaNet plus Qwen Sparse Attention to keep memory low, and ships under Apache-2.0.\n\nDay-one support covers Hugging Face Transformers, vLLM, SGLang, llama.cpp GGUF builds and oMLX on Apple Silicon. Hugging Face says multi-token prediction sped up generation 22% on an M5 Mac.\n\nWhy it matters: big-model knowledge at small-model compute means capable, private local AI. We're tracking how it holds up in independent benchmarks at AI Parabellum.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Qwen #Qwen4 #Alibaba #OpenSourceAI #LocalLLM #MixtureOfExperts #llamacpp #HuggingFace",
+  "post_caption": "Open models just got a lot more efficient. Qwen4-35B-A3B packs 35B main parameters, a 1M-token window and image and video input, yet runs with roughly 3B active per token.\n\nAlibaba says more Qwen 4 open models are coming, so this is only the first. Would you run it locally? 💻\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Qwen #Qwen4 #Alibaba #OpenSourceAI #LocalLLM #MixtureOfExperts #llamacpp #HuggingFace",
+  "seed": 246,
+  "date": "Dec 4, 2026",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/alibaba-qwen4-35b-a3b-open-model-1m-context/"
+}

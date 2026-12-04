@@ -1,0 +1,26 @@
+{
+  "title": "Salesforce Gives AI Agents Their Own Logins and Shared Memory",
+  "highlight": "Own Logins",
+  "dek": "Agent Identity and Agent Memory aim to keep enterprise AI agents accountable.",
+  "facts": [
+    {
+      "value": "Dec 8",
+      "label": "Agent Identity becomes generally available"
+    },
+    {
+      "value": "32%",
+      "label": "Increase in task success in benchmarks"
+    },
+    {
+      "value": "100+",
+      "label": "Early adopter customers already using it"
+    }
+  ],
+  "caption": "Your AI agents are probably using your login right now. Salesforce wants to end that. 🔐\n\nSalesforce just announced Agent Identity, which gives every AI agent its own distinct identity, plus Scoped Access so admins can control exactly what each agent can see and do. Agents acting for an employee can never exceed that person's permissions. It goes generally available December 8, 2026, with premium governance tools coming in January 2027.\n\nThe companion feature, Agent Memory, built on Data 360, gives agents a shared, governed memory and knowledge graph. If a customer tells one agent about expansion plans, another agent can use that fact later. It works with Claude, ChatGPT, Copilot and Gemini via MCP, not just Agentforce. Salesforce reports a 32% jump in task success in internal benchmarks.\n\nAt AI Parabellum, we see this as a sign that agent security and identity are becoming core enterprise infrastructure, with IBM, ServiceNow and Databricks racing in the same direction.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Salesforce #AgentIdentity #AgentMemory #Agentforce #AIAgents #EnterpriseAI #ModelContextProtocol #AISecurity",
+  "post_caption": "Who changed that CRM record: a person or a bot? Salesforce's new Agent Identity makes the answer clear by giving each AI agent its own login and limited permissions, arriving December 8.\n\nPaired with Agent Memory, agents can now share what they learn about customers across Claude, ChatGPT, Copilot, Gemini and Agentforce, within strict permission rules.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Salesforce #AgentIdentity #AgentMemory #Agentforce #AIAgents #EnterpriseAI #ModelContextProtocol #AISecurity",
+  "seed": 244,
+  "date": "Dec 3, 2026",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/salesforce-agent-identity-agent-memory-ai-agents/"
+}

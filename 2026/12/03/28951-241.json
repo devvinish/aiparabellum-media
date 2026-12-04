@@ -1,0 +1,26 @@
+{
+  "title": "Anthropic, OpenAI and Google Push for Quantum-Safe Encryption Now",
+  "highlight": "Quantum-Safe Encryption",
+  "dek": "Eight tech giants back new U.S. guidance after AI exposed weaknesses in crypto math.",
+  "facts": [
+    {
+      "value": "8",
+      "label": "Tech giants signed the joint statement"
+    },
+    {
+      "value": "Dec 2",
+      "label": "NSA told agencies to accelerate migration"
+    },
+    {
+      "value": "2030",
+      "label": "Old NSA deadline to phase out legacy crypto"
+    }
+  ],
+  "caption": "AI just started cracking the math that protects the internet, and Big Tech is sounding the alarm. 🔐\n\nAmazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle signed a joint statement backing new U.S. guidance to move to NIST's post-quantum cryptography standards as fast as possible. It follows an NSA advisory telling national security systems to \"immediately accelerate\" the switch, after frontier AI labs disclosed new discoveries affecting some encryption in use today.\n\nThe trigger: Anthropic published lattice cryptography papers found with help from unreleased Claude models, including a theoretical quantum attack on ML-KEM and ML-DSA. Officials say there's no immediate threat, but RSA and elliptic-curve encryption are already known to be breakable by a big enough quantum computer, and attackers may be collecting data now to decrypt later.\n\nFor most people, updates will handle it. For IT and security teams, post-quantum migration is now a current project, not a someday plan. We break it all down daily at AI Parabellum.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #PostQuantumCryptography #Cybersecurity #Anthropic #OpenAI #QuantumComputing #NSA #Encryption #NIST",
+  "post_caption": "Rivals Anthropic and OpenAI rarely sign the same message, but this one is about keeping the internet's encryption safe.\n\nEight tech giants now back the U.S. push to adopt NIST post-quantum standards faster, after AI models began finding real weaknesses in cryptography math. Keep your devices updated, and if you run IT, start your migration plan now.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #PostQuantumCryptography #Cybersecurity #Anthropic #OpenAI #QuantumComputing #NSA #Encryption #NIST",
+  "seed": 241,
+  "date": "Dec 3, 2026",
+  "seconds": 19,
+  "cover_ms": 5220,
+  "link": "https://aiparabellum.com/anthropic-openai-google-back-post-quantum-cryptography-push/"
+}

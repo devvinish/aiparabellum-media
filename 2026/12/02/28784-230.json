@@ -1,0 +1,26 @@
+{
+  "title": "Claude Managed Agents Land on Amazon Bedrock in Preview",
+  "highlight": "Claude Managed Agents",
+  "dek": "AWS now runs Anthropic's agent service inside Bedrock, no extra fee.",
+  "facts": [
+    {
+      "value": "Dec 1",
+      "label": "Announced at AWS re:Invent"
+    },
+    {
+      "value": "14",
+      "label": "AWS Regions supported at launch"
+    },
+    {
+      "value": "$0",
+      "label": "Extra fee beyond models and resources"
+    }
+  ],
+  "caption": "Anthropic's Claude agents can now run inside your AWS account, and AWS runs the service for you. 🚀\n\nAWS announced at re:Invent that Claude Managed Agents is now in preview on Amazon Bedrock. It's Anthropic's ready-made harness for long-running autonomous agents that plan, write and run code, call tools and work through multi-step jobs like legacy modernization, security incidents and audit evidence gathering.\n\nThe big draw is control. Data stays within AWS, tools and code run in your own account, access is managed with IAM, and activity can be traced in CloudTrail and CloudWatch. There's no extra charge: you pay only for the Claude models and AWS resources your agents use, across 14 Regions.\n\nWe at AI Parabellum see this as a big unlock for enterprises that wanted Claude agents without leaving AWS. Just watch costs on long-running agents with top models.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #AmazonBedrock #AWS #reInvent #AIAgents #ClaudeManagedAgents #AgenticAI",
+  "post_caption": "No new vendor account and no separate contract: Claude agents now bill straight through AWS.\n\nClaude Managed Agents is in preview on Amazon Bedrock, with Anthropic building the harness and AWS operating it. IAM, CloudTrail and CloudWatch cover governance, and there's no fee on top of model and resource usage. ⚙️\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #AmazonBedrock #AWS #reInvent #AIAgents #ClaudeManagedAgents #AgenticAI",
+  "seed": 230,
+  "date": "Dec 1, 2026",
+  "seconds": 19,
+  "cover_ms": 5220,
+  "link": "https://aiparabellum.com/claude-managed-agents-amazon-bedrock-preview/"
+}

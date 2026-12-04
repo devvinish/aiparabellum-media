@@ -1,0 +1,26 @@
+{
+  "title": "DoorDash Says Hackers Used AI Tools to Steal Customer Data",
+  "highlight": "AI Tools",
+  "dek": "Names, emails, phones and addresses exposed; passwords and cards were safe.",
+  "facts": [
+    {
+      "value": "Oct 22",
+      "label": "Data theft window began, ending Nov 25"
+    },
+    {
+      "value": "4",
+      "label": "Countries hit: US, Canada, Australia, NZ"
+    },
+    {
+      "value": "0",
+      "label": "Passwords or payment cards accessed"
+    }
+  ],
+  "caption": "Hackers didn't need a big team to break into DoorDash. They used AI. 🚨\n\nDoorDash confirmed a data breach where attackers used automated AI tools to get into its systems between October 22 and November 25. Names, email addresses, phone numbers and delivery addresses were exposed for users in the US, Canada, Australia and New Zealand. Passwords, payment cards, bank details and government IDs were not accessed, and the company hasn't said how many people were affected.\n\nWhy it matters: a household-name app openly blaming AI for a breach shows automated hacking has moved from lab demos into real attacks. The bigger risk now is phishing: scam texts and emails that know your real name and address. We break it down at AI Parabellum.\n\nDoorDash will never ask for your password or sign-in code. Treat any urgent \"verify your account\" message with suspicion, even if it looks polished.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #DoorDash #DataBreach #Cybersecurity #AIHacking #Phishing #AISecurity #Privacy",
+  "post_caption": "Got a text about your DoorDash order that seems a little too convincing? Think twice.\n\nAfter an AI-assisted breach exposed customer contact details, scammers may use your real name, phone number and address to look legit. Your passwords and cards weren't taken, but never share a sign-in code. 🔒\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #DoorDash #DataBreach #Cybersecurity #AIHacking #Phishing #AISecurity #Privacy",
+  "seed": 247,
+  "date": "Dec 4, 2026",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/doordash-ai-tools-data-breach-customer-contact-info/"
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Jeff Dean's Discovery Loop Raises $1.2B Seed to Automate Science",
+  "highlight": "$1.2B Seed",
+  "dek": "The ex-Google chief scientist's startup wants AI to run the experiment loop.",
+  "facts": [
+    {
+      "value": "$1.2B",
+      "label": "Oversubscribed seed round"
+    },
+    {
+      "value": "200+",
+      "label": "Individual investors, incl. Hinton, LeCun"
+    },
+    {
+      "value": "5,000+",
+      "label": "Automated improvement loops run so far"
+    }
+  ],
+  "caption": "A three-month-old startup just raised $1.2 billion. In its seed round. 🤯\n\nDiscovery Loop, co-founded by former Google chief scientist Jeff Dean with Sanjay Ghemawat, Quoc Le and Oriol Vinyals, wants AI to run the whole scientific loop: propose experiments, run thousands in parallel, learn from the results and repeat. Radical Ventures and Khosla Ventures led the round, with Alphabet, Lightspeed and Kleiner Perkins joining, plus 200+ individuals including Geoffrey Hinton, Yann LeCun and Fei-Fei Li.\n\nIts first target is machine learning research itself. The team says it has already run 5,000+ automated improvement loops on its own models and infrastructure, and claims 10x per-person productivity, a figure not independently verified.\n\nWe're tracking this at AI Parabellum because it signals where investors think AI agents are headed next: not just chat or coding, but real research. The big question is whether in-house wins turn into breakthroughs in medicine, energy and beyond.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #JeffDean #DiscoveryLoop #AIResearch #AIAgents #StartupFunding #KhoslaVentures #Alphabet #MachineLearning",
+  "post_caption": "Geoffrey Hinton, Yann LeCun and Fei-Fei Li on the same cap table? That's Discovery Loop, Jeff Dean's new AI startup.\n\nIts $1.2 billion seed round, led by Radical Ventures and Khosla Ventures with Alphabet on board, funds a bold bet: AI agents that automate scientific discovery, starting with ML research. 🔬\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #JeffDean #DiscoveryLoop #AIResearch #AIAgents #StartupFunding #KhoslaVentures #Alphabet #MachineLearning",
+  "seed": 234,
+  "date": "Dec 2, 2026",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/jeff-dean-discovery-loop-raises-1-2b-seed/"
+}

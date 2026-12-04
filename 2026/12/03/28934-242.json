@@ -1,0 +1,26 @@
+{
+  "title": "OpenAI and SpaceX Deal Keeps GPT-6 Models in Grok Build",
+  "highlight": "GPT-6 Models",
+  "dek": "A planned cutoff is replaced by a deal with stronger output protections.",
+  "facts": [
+    {
+      "value": "Dec 2",
+      "label": "Date the new agreement was announced"
+    },
+    {
+      "value": "0.2%",
+      "label": "Distillation success rate on GPT-6.2 Astra"
+    },
+    {
+      "value": "Nov 12",
+      "label": "Original shutoff date that never happened"
+    }
+  ],
+  "caption": "The breakup is off. OpenAI's models are staying in Grok Build, the coding tool formerly known as Cursor 👀\n\nOn December 2, OpenAI and SpaceX confirmed a new agreement that keeps the whole GPT-6 family, including Astra and Sol 6.2, inside Grok Build and widens access to Astra. OpenAI had planned to cut SpaceX off after SpaceX bought Cursor in August, citing worries about how its models would be used.\n\nWhat changed? Stronger protections against distillation, where a model's outputs are used to train a rival. OpenAI says its new defenses cut the success rate of extracting protected reasoning from 54% to 0.2%.\n\nFor developers, nothing breaks and third-party models are still supported, but expect stricter rules on model outputs. We're following the story at AI Parabellum.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #SpaceX #GrokBuild #GPT6 #Cursor #AICoding #Distillation #DevTools",
+  "post_caption": "Months of deadline pressure for Grok Build developers just ended. OpenAI and SpaceX struck a deal that keeps GPT-6, Astra and Sol 6.2 in the app, with wider Astra access on the way.\n\nThe catch: tighter terms on what you can do with model outputs, so re-read the rules before building pipelines.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #SpaceX #GrokBuild #GPT6 #Cursor #AICoding #Distillation #DevTools",
+  "seed": 242,
+  "date": "Dec 3, 2026",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/openai-spacex-deal-keeps-models-in-grok-build/"
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Nvidia and SpaceX Are Putting Vera Rubin AI Computers in Orbit",
+  "highlight": "in Orbit",
+  "dek": "Kyber Galaxy is a space-ready Vera Rubin system for solar-powered satellites.",
+  "facts": [
+    {
+      "value": "72",
+      "label": "Rubin GPUs linked in one Kyber Galaxy"
+    },
+    {
+      "value": "1/3",
+      "label": "The size of the ground version"
+    },
+    {
+      "value": "Dec 1 2026",
+      "label": "Unveiled at Nvidia GTC Washington"
+    }
+  ],
+  "caption": "The next big AI data center might not be on Earth at all. 🚀\n\nNvidia just launched Nvidia Space Computing, built around Kyber Galaxy, a space-ready version of its Vera Rubin NVL72 system codesigned with SpaceX. It packs 72 Rubin GPUs and 36 Vera CPUs into a radiation-tolerant package one-third the size of the ground version, running on solar power and cooled by radiators that push heat into space.\n\nWhy it matters: AI is hitting power grid and cooling limits on the ground. In orbit, sunlight is plentiful and satellite imagery can be analyzed on the spot for disaster response and climate monitoring. Developers keep the same CUDA stack, and SpaceX plans to launch it on Starmind satellites via Starship.\n\nStill no launch date or pricing, so this is an early bet. We're tracking the orbital AI race at AI Parabellum, with Google's Suncatcher also in the mix.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Nvidia #SpaceX #KyberGalaxy #VeraRubin #OrbitalDataCenters #SpaceComputing #Starship #AIInfrastructure",
+  "post_caption": "Solar-powered GPUs circling the planet are now on Nvidia's roadmap. Kyber Galaxy squeezes a full Vera Rubin NVL72 into a radiation-hardened system for SpaceX satellites, aimed at orbital inference and real-time Earth observation.\n\nNo launch date yet, but Elon Musk calls space the most economically compelling place to put compute. 🛰️\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Nvidia #SpaceX #KyberGalaxy #VeraRubin #OrbitalDataCenters #SpaceComputing #Starship #AIInfrastructure",
+  "seed": 226,
+  "date": "Dec 1, 2026",
+  "seconds": 19,
+  "cover_ms": 5480,
+  "link": "https://aiparabellum.com/nvidia-spacex-kyber-galaxy-orbital-data-centers/"
+}

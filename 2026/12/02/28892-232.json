@@ -1,0 +1,26 @@
+{
+  "title": "Claude Finds Logic Bugs That Fuzzing Completely Missed",
+  "highlight": "Logic Bugs",
+  "dek": "Anthropic's simple agentic code review beat fuzzing and symbolic execution.",
+  "facts": [
+    {
+      "value": "11 of 21",
+      "label": "Bugs found blind by agentic code review"
+    },
+    {
+      "value": "316",
+      "label": "Extra unique bugs turned up in tests"
+    },
+    {
+      "value": "100+",
+      "label": "Soundness bugs in Linux eBPF verifier"
+    }
+  ],
+  "caption": "The best AI bug hunter isn't a fancy pipeline. It's Claude reading the code. 🔍\n\nAnthropic published research on December 2 testing four ways to find logic bugs, the sneaky flaws that don't crash anything but break how software is supposed to behave. With no hints, a plain agentic code review using Claude Code rediscovered 11 of 21 historical bugs. AI-driven fuzzing and symbolic execution found zero.\n\nThe method also uncovered real, fresh flaws: a macOS Finder helper bug that let any local user get a root shell, a firmware check flaw in the Caliptra chip security project, dozens of Rust compiler type safety issues and over a hundred soundness bugs in the Linux eBPF verifier. Newer Claude Opus and Mythos models did far better than older ones.\n\nAt AI Parabellum we see the takeaway as twofold: defenders should try simple agentic code review first, and everyone should patch faster, because attackers can use the same tricks.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #ClaudeCode #Cybersecurity #LogicBugs #BugHunting #LinuxKernel #AppSec",
+  "post_caption": "No crashes, no warnings, just broken rules hiding in the code. That's what Claude is now catching on its own.\n\nIn Anthropic's new study, simple agentic code review beat fuzzing and symbolic execution and led to patched flaws in macOS, Linux and the Caliptra chip project.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #ClaudeCode #Cybersecurity #LogicBugs #BugHunting #LinuxKernel #AppSec",
+  "seed": 232,
+  "date": "Dec 2, 2026",
+  "seconds": 19,
+  "cover_ms": 5090,
+  "link": "https://aiparabellum.com/anthropic-claude-finds-logic-bugs-macos-rust-ebpf/"
+}

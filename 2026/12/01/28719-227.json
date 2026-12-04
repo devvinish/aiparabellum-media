@@ -1,0 +1,26 @@
+{
+  "title": "Nvidia Launches Model Risk Bench to Find and Fix AI Safety Risks",
+  "highlight": "Model Risk Bench",
+  "dek": "A shared test-fix-measure loop for AI model safety, built with Microsoft.",
+  "facts": [
+    {
+      "value": "Dec 1 2026",
+      "label": "Announced at Nvidia GTC in Washington"
+    },
+    {
+      "value": "12+",
+      "label": "AI and security firms contributing"
+    },
+    {
+      "value": "Microsoft",
+      "label": "Co-built the shared risk taxonomy"
+    }
+  ],
+  "caption": "Picking an AI model for your business just got a lot less like guesswork. 🛡️\n\nNvidia has launched Model Risk Bench, a suite that lets companies find safety weaknesses in AI models, apply targeted fixes through post-training, and then measure whether those fixes worked without breaking useful behavior. It's built on a shared risk taxonomy Nvidia created with Microsoft, now published on GitHub.\n\nMore than a dozen partners are contributing, including Scale AI, Hugging Face, Cisco, Gray Swan and Goodfire. Artificial Analysis is also using the taxonomy in its new Safety Index, a leaderboard comparing open-weight and closed models on cybersecurity and content harms, and checking whether models refuse too much.\n\nWhy it matters: safety claims are hard to compare across dozens of models. A common standard makes them checkable. We're following how widely model builders adopt it here at AI Parabellum.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Nvidia #ModelRiskBench #AISafety #Microsoft #Nemotron #ArtificialAnalysis #AIAgents #ResponsibleAI",
+  "post_caption": "AI safety claims finally get a common yardstick. Nvidia and Microsoft built a shared risk taxonomy, and Model Risk Bench uses it to test, fix and re-test models, with fixes already applied to Nvidia's Nemotron models.\n\nIf you run AI agents, watch the new benchmarks on tool misuse, overreach and sandbox escapes. ⚠️\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Nvidia #ModelRiskBench #AISafety #Microsoft #Nemotron #ArtificialAnalysis #AIAgents #ResponsibleAI",
+  "seed": 227,
+  "date": "Dec 1, 2026",
+  "seconds": 20,
+  "cover_ms": 5610,
+  "link": "https://aiparabellum.com/nvidia-model-risk-bench-ai-safety-microsoft/"
+}

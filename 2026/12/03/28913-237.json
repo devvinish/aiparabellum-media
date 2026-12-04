@@ -1,0 +1,26 @@
+{
+  "title": "Business Users Now Lean on OpenAI's Reasoning Models 3.5x More",
+  "highlight": "3.5x More",
+  "dek": "OpenAI's own data shows work users picking heavier \"thinking\" models.",
+  "facts": [
+    {
+      "value": "3.5x",
+      "label": "Frontier requests per business user"
+    },
+    {
+      "value": "1.4x",
+      "label": "Growth in all requests, same period"
+    },
+    {
+      "value": "0.34",
+      "label": "Benchmark-to-usage link, 19 departments"
+    }
+  ],
+  "caption": "People at work aren't just using ChatGPT more. They're picking the slow, heavy \"thinking\" models. 🧠\n\nA new OpenAI Economic Research report finds that weekly requests to frontier reasoning models per active ChatGPT Business and Enterprise user grew 3.5x between April 20 and November 22, 2026. Total requests rose only 1.4x. The window covers the GPT-5.5, GPT-5.6 and GPT-6 launches, and engineering, IT and research teams lead the shift.\n\nThe twist: benchmarks only partly explain it. Departments where GPT-5.6 gained most on GDPval grew usage faster, but the correlation was a modest 0.34. Keep in mind the data comes from the company selling these models.\n\nWe break it down at AI Parabellum. Takeaway for teams: match the model to the task, test new releases on real work, and watch your costs.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #ChatGPT #ChatGPTEnterprise #GPT6 #ReasoningModels #GDPval #EnterpriseAI #AIBenchmarks",
+  "post_caption": "Reasoning models are taking over more of the workday. OpenAI says frontier model requests per business user jumped 3.5x since April, far outpacing overall ChatGPT usage growth of 1.4x.\n\nTechnical teams lead the way, and better GDPval scores only modestly predicted which departments adopted faster. 📊\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #ChatGPT #ChatGPTEnterprise #GPT6 #ReasoningModels #GDPval #EnterpriseAI #AIBenchmarks",
+  "seed": 237,
+  "date": "Dec 2, 2026",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/openai-study-business-frontier-model-use-up-3-5x/"
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Nvidia Launches Vera RTX PRO Server to Make AI Agents Safer",
+  "highlight": "Vera RTX PRO Server",
+  "dek": "New hardware plus OpenShell guardrails for enterprise AI agents.",
+  "facts": [
+    {
+      "value": "200x",
+      "label": "Faster than x86 CPU-only servers"
+    },
+    {
+      "value": "60%",
+      "label": "Accuracy boost from verified skills"
+    },
+    {
+      "value": "H1 2027",
+      "label": "When Dell, HPE, Lenovo start selling"
+    }
+  ],
+  "caption": "AI agents are getting a bouncer, and Nvidia just hired a whole security team for it. 🛡️\n\nAt GTC Washington, Nvidia unveiled the Vera RTX PRO Server, built to run agent tools up to 200x faster than x86 CPU-only servers on CUDA-X apps. It also expanded OpenShell, its open source agent runtime now hosted by the CNCF, which lets companies control what an agent can read, run and reach from outside the agent itself.\n\nAnthropic is tying OpenShell to self-hosted Claude Managed Agents for regulated industries, while CrowdStrike, Palantir, ServiceNow, IBM, Databricks and Perplexity are building on it too. Agent safety is becoming a shared industry layer instead of each vendor going it alone.\n\nWe break down stories like this every day at AI Parabellum. The servers ship in the first half of 2027, but OpenShell is on GitHub for teams to test right now.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Nvidia #OpenShell #VeraRTXPRO #AIAgents #Anthropic #Claude #CrowdStrike #AISafety",
+  "post_caption": "Who decides what an AI agent is allowed to touch? Nvidia wants the answer to be OpenShell, not the agent itself.\n\nWith Anthropic's Claude, CrowdStrike and ServiceNow on board, plus the new Vera RTX PRO Server arriving in 2027, Nvidia is pitching both the speed and the guardrails enterprises need to trust AI agents at work. 🔒\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Nvidia #OpenShell #VeraRTXPRO #AIAgents #Anthropic #Claude #CrowdStrike #AISafety",
+  "seed": 225,
+  "date": "Dec 1, 2026",
+  "seconds": 19,
+  "cover_ms": 5480,
+  "link": "https://aiparabellum.com/nvidia-vera-rtx-pro-server-openshell-agent-safety/"
+}
