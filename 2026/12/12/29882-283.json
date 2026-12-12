@@ -1,0 +1,26 @@
+{
+  "title": "Trump's NSPM-19 Orders Agencies to Use AI for Cyber Defense",
+  "highlight": "NSPM-19",
+  "dek": "Federal agencies get 30 days to map every internet-facing system.",
+  "facts": [
+    {
+      "value": "30 days",
+      "label": "To inventory internet-facing systems"
+    },
+    {
+      "value": "Dec 11",
+      "label": "White House posted the memo"
+    },
+    {
+      "value": "12 months",
+      "label": "To retire outdated, end-of-life systems"
+    }
+  ],
+  "caption": "Washington just put AI on the front line of its cyber defenses, and the clock is already ticking. ⏱️\n\nPresident Trump signed National Security Presidential Memorandum 19, \"Strengthening American Cybersecurity in the Era of Super Intelligence.\" Every federal civilian agency must map its internet-facing systems within 30 days, then use AI tools to find and fix weak spots. High-impact systems get deeper scans, and outdated systems are slated for replacement within 12 months, subject to funding.\n\nThe order reaches beyond federal networks. Some federal grants could soon require basic security practices, and companies that report breaches in good faith may face lighter penalties. It comes as cyberattacks hit state payroll and benefit systems and Maryland declared a state of emergency over an outage.\n\nThe big shift, as we see it at AI Parabellum: the US now treats AI as both the main cyber threat and the main cyber fix. Whether agencies can move at AI speed is the real test.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #NSPM19 #Cybersecurity #AISecurity #CISA #WhiteHouse #ZeroTrust #GovTech #AIPolicy",
+  "post_caption": "Fifteen days to name an Action Officer. Ninety days to risk-assess every system. That's the pace NSPM-19 sets for federal agencies using AI to harden their cyber defenses.\n\nThe memo also eases penalties for good-faith breach reporting and may tie federal grants to minimum security standards for states, utilities and hospitals. 🔐\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #NSPM19 #Cybersecurity #AISecurity #CISA #WhiteHouse #ZeroTrust #GovTech #AIPolicy",
+  "seed": 283,
+  "date": "Dec 12, 2026",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/trump-nspm-19-orders-agencies-ai-cybersecurity-review/"
+}

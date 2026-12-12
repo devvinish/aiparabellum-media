@@ -1,0 +1,26 @@
+{
+  "title": "Google AI Ultra Now Runs Gemini 4 in Outside Coding Agents",
+  "highlight": "Gemini 4",
+  "dek": "A 30-day pilot opens seven third-party coding tools to Ultra subscribers.",
+  "facts": [
+    {
+      "value": "7",
+      "label": "Third-party coding agents in the pilot"
+    },
+    {
+      "value": "4",
+      "label": "Models unlocked via the Ultra plan"
+    },
+    {
+      "value": "Jan 9 2027",
+      "label": "Date the 30-day pilot ends"
+    }
+  ],
+  "caption": "Your Google AI Ultra plan just escaped Google's own apps 👀\n\nIn a new 30-day pilot, Ultra subscribers can sign in to seven third-party coding agents, including Amp, OpenCode and fx from Vercel, and run Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen and Gemini 3.5 Flash-Lite. Usage comes from a separate monthly pool, so it doesn't touch your Antigravity, Gemini app or Google AI Studio limits. The pilot started December 9 and runs through January 9, 2027.\n\nThe catch: it's only for personal @gmail.com Ultra accounts. Workspace, Education, AI Pro and Plus users are left out, and only official in-app connections are allowed. Reusing an Antigravity login elsewhere still breaks the terms.\n\nWe're tracking whether Google widens this after January here at AI Parabellum. Would you switch your coding agent to Gemini 4?\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Google #Gemini4 #GoogleAIUltra #CodingAgents #Antigravity #OpenCode #Vercel #AICoding",
+  "post_caption": "Gemini 4 is coming to the coding agents developers already use, not just Google's own editor.\n\nGoogle AI Ultra subscribers can now connect Amp, OpenCode, OpenClaw, Hermes Agent and more through a 30-day pilot, with a separate monthly allowance and inference-only access that keeps Gmail and Drive off-limits. 🔒\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Google #Gemini4 #GoogleAIUltra #CodingAgents #Antigravity #OpenCode #Vercel #AICoding",
+  "seed": 260,
+  "date": "Dec 9, 2026",
+  "seconds": 19,
+  "cover_ms": 5480,
+  "link": "https://aiparabellum.com/google-ai-ultra-plan-third-party-coding-agents-pilot/"
+}

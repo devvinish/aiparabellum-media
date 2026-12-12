@@ -1,0 +1,26 @@
+{
+  "title": "Thinking Machines Opens Tinker Serving to Run Custom Models Live",
+  "highlight": "Tinker Serving",
+  "dek": "Train and serve custom models in one place, with no waitlist and no export step.",
+  "facts": [
+    {
+      "value": "Dec 9",
+      "label": "Public beta of Tinker Serving announced"
+    },
+    {
+      "value": "99.9%",
+      "label": "Uptime target during the beta"
+    },
+    {
+      "value": "3 APIs",
+      "label": "OpenAI, Anthropic-style and Inference SDK"
+    }
+  ],
+  "caption": "Fine-tuning a model is only half the job. Thinking Machines just took care of the other half. 🚀\n\nThinking Machines Lab opened a public beta of Tinker Serving, letting developers run the custom models they train on Tinker as a production API. No exporting weights, no second hosting vendor, no waitlist, and existing Tinker API keys work right away. It serves LoRA checkpoints and base models like Inkling 2 Mini, GLM-5.3, DeepSeek-V4.1-Flash and Qwen on dedicated endpoints.\n\nIt supports OpenAI-compatible and Anthropic-compatible APIs plus a new low-level Inference SDK, and costs the same as Tinker sampling during the beta. The lab says it won't train on your prompts or outputs and is targeting 99.9% uptime.\n\nWhy it matters: Thinking Machines now competes directly with inference platforms and cloud providers. We're tracking how this plays out for custom AI models here at AI Parabellum.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #ThinkingMachines #TinkerServing #Tinker #FineTuning #LLMInference #OpenSourceAI #LoRA #MiraMurati",
+  "post_caption": "From training run to live API without leaving the platform. Thinking Machines' Tinker Serving beta lets developers deploy fine-tuned models with the same key and the same price as Tinker sampling.\n\nIt's open now with no waitlist, though default concurrency limits apply while the beta runs.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #ThinkingMachines #TinkerServing #Tinker #FineTuning #LLMInference #OpenSourceAI #LoRA #MiraMurati",
+  "seed": 262,
+  "date": "Dec 9, 2026",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/thinking-machines-tinker-serving-public-beta/"
+}

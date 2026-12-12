@@ -1,0 +1,26 @@
+{
+  "title": "OpenAI's GPT-6.2 Astra Matches Experts on Cryo-EM Analysis",
+  "highlight": "GPT-6.2 Astra",
+  "dek": "A new 100-task benchmark tests AI agents on 3D molecular structures.",
+  "facts": [
+    {
+      "value": "100",
+      "label": "Tasks in the new CryoAnalysisBench"
+    },
+    {
+      "value": "0.1 Å",
+      "label": "Gap to expert results on test samples"
+    },
+    {
+      "value": "80%+",
+      "label": "Complexes with closely matching backbone"
+    }
+  ],
+  "caption": "An AI just wrote its own lab software and nearly matched expert scientists 🔬\n\nOpenAI says GPT-6.2 Astra can handle much of the cryo-EM analysis researchers use to figure out the 3D shapes of molecules. Working on its own inside an offline container with the Codex harness, Astra rebuilt density maps from raw microscope movies and built atomic models. On three standard samples, its resolutions landed within 0.1 angstrom of published expert results.\n\nThe wild part: without tools like RELION, Astra wrote its own GPU-accelerated code for motion correction, classification and refinement. OpenAI built the new 100-task CryoAnalysisBench with Ligo Biosciences to test it.\n\nThe caveats matter. Results come from OpenAI on a benchmark it helped design, they're strongest on easier molecules, and independent labs haven't repeated them yet. We're following how AI agents move into real science here at AI Parabellum, and faster structure analysis could one day speed up drug discovery.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #GPT62Astra #CryoEM #StructuralBiology #AIinScience #DrugDiscovery #Codex #AIAgents",
+  "post_caption": "Cryo-EM analysis that can take scientists weeks just got an AI challenger. OpenAI's GPT-6.2 Astra approached or matched expert results on several standard samples in the new CryoAnalysisBench, and backbones matched deposited structures in over 80% of complexes tested.\n\nIt's still early and strongest on easier targets, but it shows AI agents taking on hands-on lab work 🧬\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #GPT62Astra #CryoEM #StructuralBiology #AIinScience #DrugDiscovery #Codex #AIAgents",
+  "seed": 274,
+  "date": "Dec 10, 2026",
+  "seconds": 19,
+  "cover_ms": 5090,
+  "link": "https://aiparabellum.com/openai-gpt-6-2-astra-cryo-em-analysis-benchmark/"
+}

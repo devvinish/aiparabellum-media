@@ -1,0 +1,26 @@
+{
+  "title": "Databricks Launches Genie AI Agents for Banks and Insurers",
+  "highlight": "Genie AI Agents",
+  "dek": "Five read-only agents that use each firm's own financial definitions.",
+  "facts": [
+    {
+      "value": "5",
+      "label": "Context Engines, from credit risk to AML"
+    },
+    {
+      "value": "91%",
+      "label": "Task runs passed in vendor-run benchmark"
+    },
+    {
+      "value": "2,000+",
+      "label": "Financial services firms using Databricks"
+    }
+  ],
+  "caption": "Two banks can report the same metric and calculate it completely differently. Databricks just built AI agents around that problem. 🏦\n\nDatabricks launched Genie for Financial Services, five ready-made AI agents called Context Engines covering credit risk, treasury, anti-money laundering, insurance underwriting and investment research. Each one maps to a firm's own approved definitions, and every answer links back to source data in Unity Catalog.\n\nThe agents are read-only by design: they don't approve credit, place trades or file suspicious activity reports. People still make the calls. Databricks says a question like what drove net interest margin down in Q3 can go from days of analysis to seconds, and it cites a 91% pass rate in a benchmark run with Turing, though that's a vendor test, not an independent result.\n\nWe're tracking how vertical AI agents move into banking and insurance at AI Parabellum. Versions for manufacturing, retail, healthcare and life sciences are planned for January 2027.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Databricks #GenieAI #FinancialServices #AIAgents #Banking #InsurTech #AML #FinTech",
+  "post_caption": "Banks don't need a smarter AI model, they need one that speaks their language. That's the bet behind Databricks' new Genie for Financial Services.\n\nFive read-only agents for credit, treasury, KYC and AML, underwriting and investment research, each tied to a firm's governed data and tested against known answers before anyone relies on them.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Databricks #GenieAI #FinancialServices #AIAgents #Banking #InsurTech #AML #FinTech",
+  "seed": 267,
+  "date": "Dec 10, 2026",
+  "seconds": 19,
+  "cover_ms": 5220,
+  "link": "https://aiparabellum.com/databricks-genie-financial-services-ai-agents-banks/"
+}

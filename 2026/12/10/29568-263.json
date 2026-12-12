@@ -1,0 +1,26 @@
+{
+  "title": "Claude API Adds Async Tools So Agents Keep Working",
+  "highlight": "Async Tools",
+  "dek": "Claude no longer freezes while slow tool calls run in the background.",
+  "facts": [
+    {
+      "value": "Dec 9",
+      "label": "Async tools launch in release notes"
+    },
+    {
+      "value": "4",
+      "label": "Platforms supporting async tools"
+    },
+    {
+      "value": "Beta",
+      "label": "Status in Claude Managed Agents"
+    }
+  ],
+  "caption": "Your AI agent no longer has to sit and stare at a spinner. ⏳\n\nAnthropic just launched async tools on the Claude API. When a tool call takes minutes, like a test run, build or deploy, your app can reply right away with a \"running\" status. Claude keeps chatting, calling faster tools and answering questions until the real result arrives. A new built-in wait tool lets Claude pause cleanly instead of guessing. The feature also arrives in beta for Claude Managed Agents.\n\nThere's a catch: late results open more room for prompt injection. Anthropic says your own code, not Claude's judgment, must guard risky steps like refunds, payments and deploys. We break down what developers need to know at AI Parabellum.\n\nWould you let your agent multitask on long jobs? 👇\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #ClaudeAPI #AIAgents #AsyncTools #ClaudeManagedAgents #PromptInjection #AIDevelopers",
+  "post_caption": "Slow tool calls used to freeze the whole Claude conversation. Not anymore.\n\nWith async tools on the Claude API, agents can start a long job, keep working on other tasks and pick up the result later. Anthropic recommends saving it for genuinely slow jobs and locking down risky actions in your own code. 🤖\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #ClaudeAPI #AIAgents #AsyncTools #ClaudeManagedAgents #PromptInjection #AIDevelopers",
+  "seed": 263,
+  "date": "Dec 9, 2026",
+  "seconds": 19,
+  "cover_ms": 5220,
+  "link": "https://aiparabellum.com/claude-api-async-tools-slow-tool-calls/"
+}

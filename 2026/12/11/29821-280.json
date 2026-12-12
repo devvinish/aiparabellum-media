@@ -1,0 +1,26 @@
+{
+  "title": "DeepMind AI Fixes Power Grid Congestion in Milliseconds",
+  "highlight": "Power Grid Congestion",
+  "dek": "Two research models reroute electricity around overloaded transmission lines.",
+  "facts": [
+    {
+      "value": "$17B+",
+      "label": "US grid congestion costs in 2025"
+    },
+    {
+      "value": "31%",
+      "label": "Overload cut by CANOS-PST in simulations"
+    },
+    {
+      "value": "1,000x",
+      "label": "Up to this much faster than old optimizers"
+    }
+  ],
+  "caption": "Your power bill may be carrying a hidden $17 billion problem ⚡\n\nGoogle DeepMind just unveiled two AI models, CANOS-PST and CANOS-Switch, that reroute electricity around overloaded power lines. In simulations on realistic US transmission networks, they found fixes in milliseconds. CANOS-PST cut overloads by 31% while running 100 to 1,000 times faster than traditional optimizers. CANOS-Switch cut overloads by 21%, matching a slower accurate optimizer.\n\nWhy it matters: grid congestion cost the US more than $17 billion in 2025, and consumers often end up paying for it. Smarter routing could also make room for more solar and wind projects without building new lines first.\n\nIt's still research, and DeepMind says real-world deployment is a long way off. We're tracking how AI is reshaping energy here at AI Parabellum. Would you trust AI to run the grid?\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #GoogleDeepMind #DeepMind #PowerGrid #EnergyAI #GraphNeuralNetworks #RenewableEnergy #CleanEnergy #MachineLearning",
+  "post_caption": "What if the power lines we already have could carry a lot more clean energy?\n\nThat's the bet behind Google DeepMind's CANOS models, which pair graph neural networks with built-in physics to steer electricity around bottlenecks. The early simulation results look strong, but grid operators will want rigorous testing before any live rollout. 🔌\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #GoogleDeepMind #DeepMind #PowerGrid #EnergyAI #GraphNeuralNetworks #RenewableEnergy #CleanEnergy #MachineLearning",
+  "seed": 280,
+  "date": "Dec 11, 2026",
+  "seconds": 19,
+  "cover_ms": 5090,
+  "link": "https://aiparabellum.com/deepmind-canos-ai-models-ease-power-grid-congestion/"
+}

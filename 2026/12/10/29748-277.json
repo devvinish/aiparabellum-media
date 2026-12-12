@@ -1,0 +1,26 @@
+{
+  "title": "Anthropic Researchers: AI Could Outpace Top Experts by 2028",
+  "highlight": "Top Experts by 2028",
+  "dek": "An economic model says AI building AI could double the recent pace of progress.",
+  "facts": [
+    {
+      "value": "69%",
+      "label": "Scenarios where AECI tops 300 by 2028"
+    },
+    {
+      "value": "219",
+      "label": "Scenarios modeled by six economists"
+    },
+    {
+      "value": "~186",
+      "label": "Current frontier AECI score"
+    }
+  ],
+  "caption": "What if AI becomes vastly smarter than the best human experts in just two years? 🤯\n\nSix economists at the Anthropic Institute just published a working paper modeling how Claude and other AI systems helping build the next generation of AI could speed up progress. In 69% of 219 scenarios, the Anthropic Epoch Capabilities Index (AECI) jumps from about 186 today to above 300 by the end of 2028. That's a leap as big as going from GPT-2 to today's best models.\n\nTheir subjective take: without deliberate pacing, there's a better than even chance AI beats top humans at most cognitive tasks, from biology and medicine to chip design and economics. The authors stress these are their own views, not official Anthropic positions, and flag big uncertainties.\n\nAt AI Parabellum, we see this as one of the clearest signals yet of how seriously frontier labs take recursive self-improvement. Whether it happens may depend on choices by labs and lawmakers as much as the tech itself.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #AGI #RecursiveSelfImprovement #AISafety #EpochAI #AIResearch #FutureOfAI",
+  "post_caption": "Recursive self-improvement just got a timeline. A new Anthropic Institute paper estimates AI may already be doubling Anthropic's rate of capabilities progress, and could surpass top human experts at most thinking tasks by late 2028 unless the industry slows down.\n\nThe catch: the authors call these scenarios, not promises, and say pacing efforts could change everything.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #AGI #RecursiveSelfImprovement #AISafety #EpochAI #AIResearch #FutureOfAI",
+  "seed": 277,
+  "date": "Dec 10, 2026",
+  "seconds": 19,
+  "cover_ms": 5220,
+  "link": "https://aiparabellum.com/anthropic-paper-ai-could-surpass-top-humans-2028/"
+}

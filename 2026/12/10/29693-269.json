@@ -1,0 +1,26 @@
+{
+  "title": "UK Drafts AI Safety Best Practices for Frontier Labs Before G20",
+  "highlight": "AI Safety",
+  "dek": "Voluntary guidance targets monitoring, transparency and risk records.",
+  "facts": [
+    {
+      "value": "3",
+      "label": "Draft best practices from UK's AISI"
+    },
+    {
+      "value": "Miami",
+      "label": "Host city of next week's G20 summit"
+    },
+    {
+      "value": "4",
+      "label": "AI guardrails the UK wants nations to back"
+    }
+  ],
+  "caption": "The UK just told the world's biggest AI labs how it thinks frontier AI should be kept in check 🛡️\n\nThe UK's AI Security Institute (AISI) released draft AI safety best practices covering three areas: monitoring risky internal AI use, reporting how fast AI research is speeding up, and documenting risks before big moves like large training runs. Anthropic, Google DeepMind, Meta and OpenAI gave input, though AISI says that doesn't mean they endorse the drafts.\n\nThe guidance is voluntary and creates no new laws. The timing matters, though: it lands just before the G20 summit in Miami, and the UK takes over the G20 presidency next year with plans for a \"Manchester Compact\" on AI.\n\nWe're tracking whether other countries sign on here at AI Parabellum. Would you trust labs to follow voluntary AI rules?\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #AISafety #AISecurityInstitute #FrontierAI #G20 #AIRegulation #OpenAI #Anthropic #GoogleDeepMind",
+  "post_caption": "Most of the riskiest AI work happens long before a model reaches your phone. The UK's new draft guidance asks labs to prove their internal monitoring actually catches harmful behavior, even if a model tries to hide it.\n\nIt's voluntary and open for feedback, but the real test comes at next week's G20 summit in Miami 👀\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #AISafety #AISecurityInstitute #FrontierAI #G20 #AIRegulation #OpenAI #Anthropic #GoogleDeepMind",
+  "seed": 269,
+  "date": "Dec 10, 2026",
+  "seconds": 19,
+  "cover_ms": 5480,
+  "link": "https://aiparabellum.com/uk-aisi-publishes-frontier-ai-safety-best-practices/"
+}

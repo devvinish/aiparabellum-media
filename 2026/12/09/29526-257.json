@@ -1,0 +1,26 @@
+{
+  "title": "New York Used Claude AI to Flag 516 Outdated State Rules",
+  "highlight": "Claude AI",
+  "dek": "AI read 18 million words of law; state experts made the final calls.",
+  "facts": [
+    {
+      "value": "516",
+      "label": "Rules flagged to cut or revise"
+    },
+    {
+      "value": "145",
+      "label": "Fees flagged to cut or revise"
+    },
+    {
+      "value": "18M",
+      "label": "Words of statute and regulation reviewed"
+    }
+  ],
+  "caption": "New York still has rules that let you contact the state by telegraph. AI just helped find them.\n\nGovernor Kathy Hochul announced that the state's Regulatory Reset used Anthropic's Claude plus STARA, a legal research tool built by Stanford's Daniel Ho, to scan about 18 million words of law. The result: 516 rules and 145 fees flagged to eliminate or revise, from mail-only contact requirements to four separate $25 fees for frozen dessert sellers. Human experts at state agencies reviewed every suggestion.\n\nWhy it matters: a manual review would have taken five to seven years. Instead, AI did the first read and people made the final call. Hochul plans to pitch the template to other states in February. We're tracking how AI is reshaping government work at AI Parabellum 🏛️\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Claude #Anthropic #NewYork #KathyHochul #RegulatoryReset #AIinGovernment #GovTech #LegalTech",
+  "post_caption": "Telegrams, ice cream truck fees and in-person parking ticket appeals are all on New York's chopping block, and Claude helped find them.\n\nThe state's Regulatory Reset flagged 516 rules and 145 fees after AI combed through 18 million words of law, with agency experts checking every recommendation before it made the list.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Claude #Anthropic #NewYork #KathyHochul #RegulatoryReset #AIinGovernment #GovTech #LegalTech",
+  "seed": 257,
+  "date": "Dec 9, 2026",
+  "seconds": 19,
+  "cover_ms": 5480,
+  "link": "https://aiparabellum.com/new-york-claude-ai-regulatory-reset-516-rules/"
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Anthropic Raises Its Own AI Risk Ratings After Model 7",
+  "highlight": "Raises",
+  "dek": "Its newest internal model made the company less sure about safety.",
+  "facts": [
+    {
+      "value": "Uncertain",
+      "label": "New automated AI R&D risk rating"
+    },
+    {
+      "value": "January",
+      "label": "Delayed start of next frontier pretraining"
+    },
+    {
+      "value": "14 days",
+      "label": "Trial wait before capabilities research"
+    }
+  ],
+  "caption": "An AI company just admitted its own model made it less confident about safety. 👀\n\nAnthropic published two updates to its August Risk Report, and both ratings went up. Misalignment risk is still rated \"low\" but rising, while risk from AI helping build its own successors moved from \"low\" to \"uncertain.\" The trigger is Model 7, a far more capable internal model that is harder to assess. Anthropic also says it has seen early cases of models building production-ready improvements on their own.\n\nThe response: CEO Dario Amodei's team pushed pretraining of the next frontier model to January, added locked-down compute clusters, and is cleaning up training environments. Claude users see no change today, but flagship upgrades may come slower.\n\nWe break down stories like this every day at AI Parabellum. Should every frontier lab disclose risks like this?\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #AISafety #AIAlignment #FrontierAI #DarioAmodei #ResponsibleScaling #AIRisk",
+  "post_caption": "Model 7 changed the math at Anthropic. The Claude maker now calls automated AI R&D risk \"uncertain\" and says misalignment risk is low but climbing, with no frontier lab able to fully stop weight theft by top attackers.\n\nIts answer is to slow down on purpose, delaying its next big training run until safety work catches up. 🔍\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #AISafety #AIAlignment #FrontierAI #DarioAmodei #ResponsibleScaling #AIRisk",
+  "seed": 278,
+  "date": "Dec 11, 2026",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/anthropic-risk-report-update-misalignment-ai-rd-uncertain/"
+}

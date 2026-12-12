@@ -1,0 +1,26 @@
+{
+  "title": "Chamberlain Makes myQ Camera AI Training Opt-In After Backlash",
+  "highlight": "Opt-In",
+  "dek": "The garage door brand rewrote its terms after users pushed back.",
+  "facts": [
+    {
+      "value": "Jan 6 2027",
+      "label": "Date the revised myQ terms take effect"
+    },
+    {
+      "value": "Dec 10",
+      "label": "Date the revised terms were last updated"
+    },
+    {
+      "value": "US, Canada",
+      "label": "Only regions where video AI tools work"
+    }
+  ],
+  "caption": "Your garage camera footage was about to become AI training data. Then customers pushed back. 🚪\n\nChamberlain Group, the company behind LiftMaster and myQ garage door openers, has rewritten its upcoming myQ terms. Using your home videos to train AI now requires your opt-in from inside the myQ app, and the terms say you keep ownership of your content. An earlier draft had claimed a perpetual, irrevocable, transferable license to customer content.\n\nIt's not a clean slate, though. Chamberlain still wants a broad worldwide license to use your content to run and improve its products. Non-video features like Anomaly Detection are no longer mentioned, so it's unclear whether sensor data could still feed AI. The ban on bots and automation tools also stays.\n\nWe're tracking this at AI Parabellum. If you own myQ gear, check your video AI settings before the new terms kick in on January 6, 2027. 🔒\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Chamberlain #myQ #LiftMaster #SmartHome #DataPrivacy #AITraining #HomeSecurity #PrivacyMatters",
+  "post_caption": "Customer backlash just changed how a smart home company handles AI and your data.\n\nChamberlain's revised myQ terms drop the permanent license and make AI training on camera video opt-in. But the content license is still broad and non-video data isn't spelled out, so review your app settings before January 6.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Chamberlain #myQ #LiftMaster #SmartHome #DataPrivacy #AITraining #HomeSecurity #PrivacyMatters",
+  "seed": 279,
+  "date": "Dec 11, 2026",
+  "seconds": 19,
+  "cover_ms": 5220,
+  "link": "https://aiparabellum.com/chamberlain-makes-myq-video-ai-training-opt-in/"
+}

@@ -1,0 +1,26 @@
+{
+  "title": "DeepMind's AlphaFold Kinome Maps How Cells Send Signals",
+  "highlight": "AlphaFold Kinome",
+  "dek": "A new AI model predicts which enzymes flip the chemical switches in our cells.",
+  "facts": [
+    {
+      "value": "150M+",
+      "label": "Free predictions across six species"
+    },
+    {
+      "value": "95%+",
+      "label": "Tag sites with unknown kinase until now"
+    },
+    {
+      "value": "Top 12",
+      "label": "Typical rank of the true kinase"
+    }
+  ],
+  "caption": "Your cells run on billions of tiny chemical switches, and for most of them, scientists have no idea who flips them. 🧬\n\nGoogle DeepMind just introduced AlphaFold Kinome, a new AI model built on AlphaFold 3 that predicts which kinase enzymes attach phosphate tags to proteins. For more than 95% of known tag sites, the responsible kinase was unknown. The model ranks every candidate in 3D using full-length proteins, and DeepMind says it cuts the list biologists need to test by nearly two-thirds.\n\nIt ships with over 150 million free predictions across six species via EMBL-EBI's AlphaFold Database, gives confidence tiers that flag when it's unsure, and was confirmed in living fission yeast with Sir Paul Nurse's lab at the Francis Crick Institute. There's even a skill for Google Antigravity agents.\n\nWe're tracking stories like this daily at AI Parabellum. A clearer wiring diagram of the cell could speed up research into diseases like cancer, though independent results will tell the full story.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #AlphaFold #GoogleDeepMind #AlphaFoldKinome #AIinScience #ComputationalBiology #DrugDiscovery #Bioinformatics #CancerResearch",
+  "post_caption": "AlphaFold went from predicting protein shapes to predicting how proteins talk to each other.\n\nAlphaFold Kinome from Google DeepMind ranks which kinases tag each protein site, with built-in trust scores, and 150M+ predictions are free for non-commercial research. 🔬\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #AlphaFold #GoogleDeepMind #AlphaFoldKinome #AIinScience #ComputationalBiology #DrugDiscovery #Bioinformatics #CancerResearch",
+  "seed": 266,
+  "date": "Dec 10, 2026",
+  "seconds": 19,
+  "cover_ms": 5090,
+  "link": "https://aiparabellum.com/google-deepmind-alphafold-kinome-maps-cell-signaling/"
+}

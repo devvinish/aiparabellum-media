@@ -1,0 +1,26 @@
+{
+  "title": "FLUX Maker Black Forest Labs Buys Mimic to Build Factory Robots",
+  "highlight": "Factory Robots",
+  "dek": "The German image AI company launches a robotics division in Zurich.",
+  "facts": [
+    {
+      "value": "60+",
+      "label": "Mimic staff joining Black Forest Labs"
+    },
+    {
+      "value": "9 figures",
+      "label": "Undisclosed deal size, per the company"
+    },
+    {
+      "value": "175+",
+      "label": "Total headcount after the acquisition"
+    }
+  ],
+  "caption": "The company behind FLUX image models now wants to run factory robots. 🤖\n\nBlack Forest Labs has acquired Zurich startup mimic robotics in a deal it describes as nine figures. More than 60 people from mimic join a new Black Forest Labs Robotics division that will sell complete robot systems to manufacturers and offer FLUX world-action models through open weights, an API and an enterprise tier.\n\nThe bet: models trained on huge amounts of video already understand how the physical world behaves, so the same skill that makes a realistic AI video could help a robot arm grab a slipping part. The two already worked together, with FLUX-mimic robots tested and deployed at Audi and joint research with BMW Group.\n\nIt puts Black Forest Labs into a crowded physical AI race with Nvidia, Google DeepMind, Tesla and Figure. We're tracking it at AI Parabellum. Would you trust an image AI company with factory robots?\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #BlackForestLabs #FLUX #MimicRobotics #PhysicalAI #Robotics #FactoryAutomation #AIRobots #Manufacturing",
+  "post_caption": "From generating pictures to moving real parts on the factory floor. Black Forest Labs just bought mimic robotics and launched a robotics unit in Zurich, its third hub after Freiburg and San Francisco.\n\nFLUX users keep their image and video tools, while robot makers get a new model supplier to watch.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #BlackForestLabs #FLUX #MimicRobotics #PhysicalAI #Robotics #FactoryAutomation #AIRobots #Manufacturing",
+  "seed": 264,
+  "date": "Dec 10, 2026",
+  "seconds": 19,
+  "cover_ms": 5480,
+  "link": "https://aiparabellum.com/black-forest-labs-acquires-mimic-robotics-startup/"
+}

@@ -1,0 +1,26 @@
+{
+  "title": "OpenAI's GPT-6.3 Astra Can Now Hear and Watch Natively",
+  "highlight": "Hear and Watch",
+  "dek": "The new flagship reads audio and video directly, at the same price.",
+  "facts": [
+    {
+      "value": "3x",
+      "label": "ChatGPT limits vs GPT-6.2 Astra"
+    },
+    {
+      "value": "25%",
+      "label": "Faster API serving speed"
+    },
+    {
+      "value": "$8",
+      "label": "Per million input tokens, unchanged"
+    }
+  ],
+  "caption": "OpenAI's flagship model no longer needs a transcript to understand your video 🎧\n\nGPT-6.3 Astra takes in audio and video directly, reading sound as tokens just like text and images. It can pick up a shift in a speaker's tone, hear background noise and link a sound to what's happening on screen. In one demo it rebuilt a tennis rally in 3D just by listening for racket hits and tracking the ball.\n\nIt's rolling out now in ChatGPT, Codex and the API at the same price as GPT-6.2 Astra, with 25% faster serving and 3x ChatGPT usage limits for Plus, Pro and Business. A new persistent mode lets it work on one problem for hours, sometimes more than a day. OpenAI also flags that the model sometimes pushes past warnings, so keep approval steps in place for agents.\n\nWe're tracking every OpenAI model release at AI Parabellum. Would you upload a meeting recording to see what it catches?\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #GPT63Astra #ChatGPT #Codex #MultimodalAI #AIVideo #LLM #GenerativeAI",
+  "post_caption": "Tone, timing, background noise: GPT-6.3 Astra picks up what transcripts miss. OpenAI's new flagship processes audio and video natively and ships at no extra cost in ChatGPT, Codex and the API.\n\nThe sleeper feature is persistent mode, which gave the model up to 24 hours per problem and lifted its math research score from 67.3% to 78.5%. 🚀\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #GPT63Astra #ChatGPT #Codex #MultimodalAI #AIVideo #LLM #GenerativeAI",
+  "seed": 282,
+  "date": "Dec 11, 2026",
+  "seconds": 19,
+  "cover_ms": 5220,
+  "link": "https://aiparabellum.com/openai-gpt-6-3-astra-native-video-audio/"
+}

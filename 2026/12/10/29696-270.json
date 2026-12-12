@@ -1,0 +1,26 @@
+{
+  "title": "Runlayer Raises $90M to Keep Enterprise AI Agents in Check",
+  "highlight": "$90M",
+  "dek": "ICONIQ leads the Series B as total funding hits $132 million.",
+  "facts": [
+    {
+      "value": "$132M",
+      "label": "Total raised across three rounds in a year"
+    },
+    {
+      "value": "1T+",
+      "label": "AI events governed for customers"
+    },
+    {
+      "value": "18,000+",
+      "label": "MCP connectors linking agents to data"
+    }
+  ],
+  "caption": "Satya Nadella and Mustafa Suleyman just backed a startup built to police AI agents. 🛡️\n\nRunlayer, a New York company selling a \"control layer\" for enterprise AI, closed a $90M Series B led by ICONIQ, with Headline, Khosla Ventures and Felicis joining. It's the company's third raise in 12 months, bringing total funding to $132M. Angels from Anthropic, OpenAI and Datadog are in too.\n\nThe platform gives IT and security teams one place to see every AI agent, tool and session, including shadow AI, and to block threats like prompt injection and data leaks in real time. It offers 18,000+ MCP connectors, keeps company context portable across tools like Cursor, Claude and Codex, and flags agents that drift from their goals. Customers include Hertz, Klaviyo, PagerDuty and Lemonade.\n\nOur take at AI Parabellum: as agents start doing real work, the money is flowing to the tools that watch and govern them, not just the models.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Runlayer #AIAgents #AIAgentSecurity #EnterpriseAI #ICONIQ #SeriesB #MCP #PromptInjection",
+  "post_caption": "Who keeps thousands of AI agents following the rules? Runlayer wants that job, and investors just handed it $90M to prove it.\n\nThe ICONIQ-led Series B lifts total funding to $132M, as agent security becomes its own budget line for enterprise IT teams.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Runlayer #AIAgents #AIAgentSecurity #EnterpriseAI #ICONIQ #SeriesB #MCP #PromptInjection",
+  "seed": 270,
+  "date": "Dec 10, 2026",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/runlayer-raises-90m-series-b-enterprise-ai-agents/"
+}

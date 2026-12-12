@@ -1,0 +1,26 @@
+{
+  "title": "Exa Raises $500M at $7B to Build Search for AI Agents",
+  "highlight": "$7B",
+  "dek": "The startup's valuation more than tripled in about seven months.",
+  "facts": [
+    {
+      "value": "$500M",
+      "label": "Series D led by Menlo Ventures"
+    },
+    {
+      "value": "$2.2B",
+      "label": "Valuation at Series C, ~7 months ago"
+    },
+    {
+      "value": "7,000+",
+      "label": "Customers, including AWS and Vercel"
+    }
+  ],
+  "caption": "Google was built for people clicking links. Exa is betting the next giant search engine will be built for AI agents. 🔎\n\nExa just raised a $500 million Series D at a $7 billion valuation, led by Menlo Ventures with TCV, Tiger Global, Evantic Capital and Sapphire Ventures. Only about seven months ago it was valued at $2.2 billion, so its value has more than tripled.\n\nFounded in 2021 by Harvard roommates Will Bryk and Jeffrey Wang, Exa runs its own web index and models so AI agents can pull clean, reliable information to reason over. More than 7,000 customers already use it, including Amazon Web Services, Cognition, Firefox, Vercel and Mercor.\n\nWhy it matters: if agents end up running more searches than humans, search APIs become core AI infrastructure. We're tracking the agent economy daily at AI Parabellum.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Exa #AIAgents #AgentSearch #MenloVentures #StartupFunding #SeriesD #SearchEngine #AIStartups",
+  "post_caption": "Most investors passed on Exa's Series A. Now the agent search startup is worth $7 billion.\n\nThe new $500M round, led by Menlo Ventures, backs a simple idea: AI agents need a search engine made for machines, not for people browsing links. 🤖\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Exa #AIAgents #AgentSearch #MenloVentures #StartupFunding #SeriesD #SearchEngine #AIStartups",
+  "seed": 258,
+  "date": "Dec 9, 2026",
+  "seconds": 19,
+  "cover_ms": 5480,
+  "link": "https://aiparabellum.com/exa-raises-500m-series-d-ai-agent-search/"
+}

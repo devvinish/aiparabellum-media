@@ -1,0 +1,26 @@
+{
+  "title": "Apple HomeView 27.3 brings ChatGPT, Claude and Gemini",
+  "highlight": "ChatGPT, Claude and Gemini",
+  "dek": "Apple's smart display now runs rival AI chatbots from your iPhone.",
+  "facts": [
+    {
+      "value": "Dec 10",
+      "label": "HomeView 27.3 release date"
+    },
+    {
+      "value": "iOS 27.3",
+      "label": "Paired iPhone version required"
+    },
+    {
+      "value": "3",
+      "label": "Named chatbots: ChatGPT, Claude, Gemini"
+    }
+  ],
+  "caption": "Siri just got company on Apple's own smart display. 🏠\n\nHomeView Software Version 27.3, released December 10, lets voice chat apps like ChatGPT, Claude and Gemini appear automatically on the HomeView screen. The apps run from your paired iPhone (iOS 27.3 or later), using the same system that brings CarPlay apps to the display. Early hands-on reports call them fairly basic, but you can start a voice chat while cooking without grabbing your phone.\n\nThe update also adds a one-tap Siri button, multi-device Siri commands, age-based Siri AI limits for kids in Family Sharing, a Soundscapes relaxation app, and fixes for Siri failing to unlock door locks and garage doors.\n\nAt AI Parabellum, we see this as a practical move: Apple makes HomeView more useful without building every AI feature itself. Would you use ChatGPT or Claude on your smart display?\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Apple #HomeView #ChatGPT #Claude #Gemini #Siri #SmartHome #iOS27",
+  "post_caption": "Your kitchen assistant doesn't have to be Siri anymore.\n\nWith HomeView 27.3, ChatGPT, Claude and Gemini show up on Apple's smart display straight from your iPhone. Add multi-device Siri commands and a long-awaited fix for locks and garage doors, and this first big update is worth installing today.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Apple #HomeView #ChatGPT #Claude #Gemini #Siri #SmartHome #iOS27",
+  "seed": 276,
+  "date": "Dec 10, 2026",
+  "seconds": 19,
+  "cover_ms": 5090,
+  "link": "https://aiparabellum.com/apple-homeview-27-3-adds-chatgpt-claude-gemini-apps/"
+}

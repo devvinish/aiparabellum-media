@@ -1,0 +1,26 @@
+{
+  "title": "AI-Coded Turntag Malware Hit US Water Utilities",
+  "highlight": "AI-Coded",
+  "dek": "Dragos says a large language model likely helped write the ICS malware.",
+  "facts": [
+    {
+      "value": "~2,000",
+      "label": "MicroLogix PLCs locked in first wave"
+    },
+    {
+      "value": "97%",
+      "label": "Of ~300 CompactLogix PLCs show altered values"
+    },
+    {
+      "value": "10th",
+      "label": "Known malware built to hit industrial systems"
+    }
+  ],
+  "caption": "Hackers didn't need elite skills to mess with America's water supply. An AI model may have helped write the code. 💧\n\nIndustrial security firm Dragos has named Turntag as the malware behind the July 2026 attacks on US water utilities, the tenth known piece of ICS malware ever found. Attackers first locked operators out of nearly 2,000 Rockwell MicroLogix PLCs at more than a hundred utilities, forcing some into manual operation, boil water advisories or shutdowns. Then Turntag quietly altered values on about 300 CompactLogix controllers.\n\nDragos believes Turntag was likely written with a large language model, based on the style of its code comments. Humans still ran the operation, and the US government blames Iranian state-sponsored hackers. Dragos tracks them as a new group called Struvite. No exploit or stolen password was needed, just controllers exposed to the open internet.\n\nAt AI Parabellum, we see this as the real warning: AI didn't make the attack clever, it made a simple attack easy to run at scale. The fix is basic: get industrial controllers off the internet and track their configurations.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Turntag #Dragos #Cybersecurity #ICSsecurity #CriticalInfrastructure #RockwellAutomation #WaterUtilities #AIMalware",
+  "post_caption": "Simple code, real damage. Dragos says Turntag, the malware that tampered with Rockwell controllers at US water utilities, was likely built with help from an AI model.\n\nThe attackers showed little understanding of the plants they hit. They just found internet-exposed PLCs and changed them, proof that AI is lowering the barrier to critical infrastructure attacks. ⚠️\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Turntag #Dragos #Cybersecurity #ICSsecurity #CriticalInfrastructure #RockwellAutomation #WaterUtilities #AIMalware",
+  "seed": 259,
+  "date": "Dec 9, 2026",
+  "seconds": 19,
+  "cover_ms": 4960,
+  "link": "https://aiparabellum.com/turntag-malware-us-water-utilities-likely-ai-coded/"
+}

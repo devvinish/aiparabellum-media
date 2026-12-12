@@ -1,0 +1,26 @@
+{
+  "title": "OpenAI Reveals the Real Water and Power Cost of a ChatGPT Query",
+  "highlight": "Water and Power",
+  "dek": "Typical questions use little, but heavy coding jobs pull the average way up.",
+  "facts": [
+    {
+      "value": "0.33 Wh",
+      "label": "Electricity for a median ChatGPT query"
+    },
+    {
+      "value": "2.9 Wh",
+      "label": "Average query, boosted by heavy tasks"
+    },
+    {
+      "value": "-49%",
+      "label": "Drop in on-site water per query since March"
+    }
+  ],
+  "caption": "Your ChatGPT question uses about as much electricity as a TV running for 15 seconds. 💧\n\nOpenAI just published its most detailed look yet at the energy, water and emissions behind ChatGPT and Codex queries, based on real requests from July 2026. A median query uses 0.33 watt-hours and a sesame-seed-sized drop of water at the data center. But the average jumps to 2.9 watt-hours, because rare, giant jobs like long Codex coding sessions and big data analysis use far more.\n\nThe good news: average electricity per query fell 27% and on-site water fell 49% from March to July. The catch: the figures skip model training, API traffic and chip making, and experts warn efficiency gains can be erased as AI use keeps growing.\n\nWe break down stories like this every day at AI Parabellum. Does this change how you think about your AI use?\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #ChatGPT #Codex #AIEnergy #DataCenters #AIWaterUse #Sustainability #ClimateTech",
+  "post_caption": "250,000 typical ChatGPT queries use about as much on-site water as one half-liter bottle.\n\nThat's from OpenAI's new report on AI energy and water use. Quick chats are cheap, but heavy Codex and agent tasks cost far more, and at billions of prompts, the totals still matter for data centers and the climate. ⚡\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #ChatGPT #Codex #AIEnergy #DataCenters #AIWaterUse #Sustainability #ClimateTech",
+  "seed": 261,
+  "date": "Dec 9, 2026",
+  "seconds": 20,
+  "cover_ms": 5610,
+  "link": "https://aiparabellum.com/openai-chatgpt-water-electricity-per-query-report/"
+}

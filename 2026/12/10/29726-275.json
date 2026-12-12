@@ -1,0 +1,26 @@
+{
+  "title": "Nvidia Will Keep Ownership of AI Chips Sent to Regional Clouds",
+  "highlight": "Keep Ownership",
+  "dek": "Jensen Huang's plan aims to stop smuggling of AI chips into China.",
+  "facts": [
+    {
+      "value": "Dec 10",
+      "label": "Huang's House Intelligence hearing date"
+    },
+    {
+      "value": "Vera Rubin",
+      "label": "First chips under the new ownership model"
+    },
+    {
+      "value": "Megaspeed",
+      "label": "Singapore cloud under export probe"
+    }
+  ],
+  "caption": "Nvidia doesn't want to sell its newest AI chips to some customers anymore. It wants to rent them. 🔒\n\nIn prepared remarks for a closed-door House Intelligence Committee hearing, CEO Jensen Huang said Nvidia will keep legal ownership of the Vera Rubin systems it supplies to regional cloud providers for their full working life. Providers can run the hardware but can't resell it. They'll also face physical inspections, GPU location checks through Nvidia's Fleet Intelligence software, and must disclose their end users.\n\nThe move follows the Megaspeed export control investigation and an indictment tied to Nvidia-powered servers being shipped into China. Huang told lawmakers that a cloud provider \"cannot resell systems it does not own.\"\n\nBig US tech giants and US businesses buying through partners aren't expected to see changes. The impact lands mostly on smaller clouds in Asia. We're following the AI chip export story daily at AI Parabellum.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Nvidia #JensenHuang #VeraRubin #AIChips #ExportControls #GPU #CloudComputing #Megaspeed",
+  "post_caption": "A cloud provider cannot resell what it doesn't own. That's the logic behind Nvidia's new end-to-end compliance model for Vera Rubin.\n\nRegional clouds will operate Nvidia's systems while Nvidia stays the owner, tracks each GPU's location and shares findings with the US government. Pricing and which providers qualify are still unknown.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Nvidia #JensenHuang #VeraRubin #AIChips #ExportControls #GPU #CloudComputing #Megaspeed",
+  "seed": 275,
+  "date": "Dec 10, 2026",
+  "seconds": 19,
+  "cover_ms": 5480,
+  "link": "https://aiparabellum.com/nvidia-keep-ownership-ai-chips-regional-cloud-providers/"
+}

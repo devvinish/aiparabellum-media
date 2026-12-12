@@ -1,0 +1,26 @@
+{
+  "title": "Getty Images Loses UK Appeal Against Stability AI",
+  "highlight": "Loses UK Appeal",
+  "dek": "UK court rules Stable Diffusion is not an infringing copy of Getty's photos.",
+  "facts": [
+    {
+      "value": "Dec 10",
+      "label": "Court of Appeal ruling handed down, 2026"
+    },
+    {
+      "value": "1988",
+      "label": "Copyright Act at the heart of the appeal"
+    },
+    {
+      "value": "12 days",
+      "label": "Length of the original 2025 High Court trial"
+    }
+  ],
+  "caption": "A UK court just ruled that a trained AI model is not a pirated copy of its training data. ⚖️\n\nGetty Images has lost its appeal against Stability AI in England's Court of Appeal. Getty argued that bringing Stable Diffusion into the UK meant dealing in an \"infringing copy\" of its photos. The court disagreed: the model doesn't store copies of Getty's images, and these import rules only cover physical objects, not model files.\n\nThat's a big win for AI companies that train models abroad and offer them in Britain. But the court kept it narrow. Whether AI training on copyrighted work is legal in the UK is still undecided, and a model that memorizes training images could face a different outcome.\n\nWe're tracking this at AI Parabellum, because a UK Supreme Court appeal or new law from Parliament could still change the rules for creators and AI developers.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #GettyImages #StabilityAI #StableDiffusion #AICopyright #UKLaw #GenerativeAI #AIArt",
+  "post_caption": "Stability AI just beat Getty Images again, this time at the UK Court of Appeal.\n\nThe judges said Stable Diffusion holds no copies of Getty's photos, so it can't be an infringing copy under UK copyright law. The bigger fight over AI training on copyrighted work is still wide open. 📸\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #GettyImages #StabilityAI #StableDiffusion #AICopyright #UKLaw #GenerativeAI #AIArt",
+  "seed": 265,
+  "date": "Dec 10, 2026",
+  "seconds": 19,
+  "cover_ms": 5090,
+  "link": "https://aiparabellum.com/getty-images-loses-uk-appeal-stability-ai-copyright/"
+}

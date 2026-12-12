@@ -1,0 +1,26 @@
+{
+  "title": "Google's Gemini Transcribe Can Handle 8 Hours of Audio at Once",
+  "highlight": "Gemini Transcribe",
+  "dek": "Two new speech-to-text models target live calls and long recordings.",
+  "facts": [
+    {
+      "value": "8 hours",
+      "label": "Max audio length in a single request"
+    },
+    {
+      "value": "93",
+      "label": "Languages supported by Gemini Transcribe 1"
+    },
+    {
+      "value": "1,000",
+      "label": "Custom vocabulary terms per request"
+    }
+  ],
+  "caption": "A full workday of audio, transcribed in one pass. 🎙️\n\nGoogle DeepMind just launched two new speech-to-text models. Gemini Transcribe Live 1 handles real-time audio for voice agents and noisy phone calls, while Gemini Transcribe 1 processes recordings up to eight hours long, with word-level timestamps and speaker separation for up to eight people on clips under 15 minutes.\n\nBoth support custom word lists of up to 1,000 terms, so drug names, stock tickers and legal citations get spelled right. Google says the batch model runs about 30% faster than the one it replaces, and its word error rate on Artificial Analysis dropped from 2.6% to 2.2%.\n\nDevelopers can use them now through the Gemini API and Google AI Studio, and they already power YouTube captions and the Gemini app. We're following how they hold up on real-world audio here at AI Parabellum.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #GeminiTranscribe #Google #GoogleDeepMind #SpeechToText #Gemini #VoiceAI #YouTube #Transcription",
+  "post_caption": "Better YouTube captions are already here, and you don't have to do anything to get them.\n\nGoogle's new Gemini Transcribe models now power automatic captions on YouTube and Shorts, with the live version built for phone calls and voice agents. Platforms like Pipecat, Agora, LiveKit and Stream are already integrating it.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #GeminiTranscribe #Google #GoogleDeepMind #SpeechToText #Gemini #VoiceAI #YouTube #Transcription",
+  "seed": 271,
+  "date": "Dec 10, 2026",
+  "seconds": 19,
+  "cover_ms": 5480,
+  "link": "https://aiparabellum.com/google-gemini-transcribe-speech-to-text-models-launch/"
+}

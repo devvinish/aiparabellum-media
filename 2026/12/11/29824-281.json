@@ -1,0 +1,26 @@
+{
+  "title": "Newsom Orders California to Prep AI Emergency Shutoffs",
+  "highlight": "AI Emergency Shutoffs",
+  "dek": "New order targets rogue AI, self-improving models and weak encryption.",
+  "facts": [
+    {
+      "value": "Dec 11",
+      "label": "Date Newsom signed the AI executive order"
+    },
+    {
+      "value": "RSI",
+      "label": "Agencies to define self-improvement metrics"
+    },
+    {
+      "value": "SB 53",
+      "label": "2025 law requiring AI safety frameworks"
+    }
+  ],
+  "caption": "California is building an off switch for rogue AI. ⚠️\n\nGovernor Gavin Newsom signed a new AI executive order on December 11 directing state agencies to prepare for tougher AI safety rules. Agencies must write guidelines for an emergency shutoff procedure, define what AI developers should disclose about recursive self-improvement (AI that builds better versions of itself), and retire encryption that AI or quantum computers could break.\n\nThe order creates no new penalties on its own. It lays the groundwork so binding laws can kick in fast, with Gov.-elect Xavier Becerra possibly calling a special session on related bills. Newsom is also urging Congress and President Trump to adopt California's framework as a national minimum.\n\nWhy it matters: California rules often shape AI products nationwide. We're tracking every step of this story at AI Parabellum.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Newsom #CaliforniaAI #AISafety #AIRegulation #RecursiveSelfImprovement #AIKillSwitch #Encryption #ExecutiveOrder",
+  "post_caption": "Self-improving AI is now on California's watch list.\n\nNewsom's latest executive order tells agencies to define reporting metrics for recursive self-improvement, draft rogue-AI shutoff protocols and upgrade state encryption. It's a setup move, not a crackdown, but it means binding rules could arrive quickly.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Newsom #CaliforniaAI #AISafety #AIRegulation #RecursiveSelfImprovement #AIKillSwitch #Encryption #ExecutiveOrder",
+  "seed": 281,
+  "date": "Dec 11, 2026",
+  "seconds": 19,
+  "cover_ms": 5090,
+  "link": "https://aiparabellum.com/newsom-executive-order-ai-emergency-shutoff-rsi-encryption/"
+}

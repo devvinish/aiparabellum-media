@@ -1,0 +1,26 @@
+{
+  "title": "Formal Raises $35M to Lock Down What AI Agents Can Touch",
+  "highlight": "$35M",
+  "dek": "a16z leads a bet on network-level security controls for AI agents.",
+  "facts": [
+    {
+      "value": "$35M",
+      "label": "Series A led by Andreessen Horowitz"
+    },
+    {
+      "value": "600K",
+      "label": "Weekly Cursor sessions guarded by Formal"
+    },
+    {
+      "value": "$40M+",
+      "label": "Total funding since 2023 founding"
+    }
+  ],
+  "caption": "What happens when a hidden line in a support ticket tells your AI agent to email out customer data? 🔐\n\nFormal, a San Francisco AI agent security startup, just raised a $35 million Series A led by Andreessen Horowitz (a16z), with Thrive Capital, Y Combinator and Definition Capital joining. Its platform sits between agents and databases, APIs and cloud tools, checking every request against policy and injecting passwords only into approved calls, so agents never see the secrets.\n\nCursor already uses it to guard model weights and training data across roughly 600,000 sessions a week, and Notion secures agents on laptops and in the cloud. The idea is least privilege: an agent should do its exact job and nothing more.\n\nAt AI Parabellum, we see this as a clear signal: access control for AI agents is moving from nice-to-have to must-have.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Formal #AIAgents #AISecurity #a16z #Cursor #Notion #Cybersecurity #StartupFunding",
+  "post_caption": "Giving AI agents a master key and hoping they behave is no longer a plan.\n\nFormal's $35M Series A from a16z backs a different approach: treat every agent as untrusted, inspect its network traffic, and block anything outside its job. Cursor, Notion, Lovable and Asana are already on board.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Formal #AIAgents #AISecurity #a16z #Cursor #Notion #Cybersecurity #StartupFunding",
+  "seed": 253,
+  "date": "Dec 8, 2026",
+  "seconds": 19,
+  "cover_ms": 5480,
+  "link": "https://aiparabellum.com/formal-raises-35m-ai-agent-least-privilege/"
+}

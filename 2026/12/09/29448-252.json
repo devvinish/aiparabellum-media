@@ -1,0 +1,26 @@
+{
+  "title": "Samsung Buys Modexus for $14.5B to Cool AI Data Centers",
+  "highlight": "$14.5B",
+  "dek": "Samsung's biggest deal ever targets the heat problem inside AI data centers.",
+  "facts": [
+    {
+      "value": "$14.5B",
+      "label": "All-cash deal, Samsung's largest ever"
+    },
+    {
+      "value": "$267.35",
+      "label": "Cash paid per Modexus share"
+    },
+    {
+      "value": "Mid-2027",
+      "label": "Expected closing, pending CFIUS review"
+    }
+  ],
+  "caption": "The next AI bottleneck isn't chips. It's heat. 🔥\n\nSamsung Electronics has agreed to buy Modexus Solutions, a US maker of air and liquid cooling systems, for about $14.5 billion in cash. It would be the biggest acquisition in Samsung's history. Modexus sells chillers and cooling gear to major North American hyperscalers and data center operators, the companies building the largest AI facilities today.\n\nWhy it matters: packed racks of GPUs throw off more heat than older setups can handle, and liquid cooling is becoming standard. Paired with FläktGroup in Europe, Samsung now wants to own cooling on both sides of the Atlantic, not just the memory chips inside AI servers.\n\nThe deal still needs Modexus shareholder approval, US antitrust clearance and a CFIUS sign-off, with closing expected in mid-2027. We're tracking every turn of the AI infrastructure race daily at AI Parabellum.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Samsung #Modexus #DataCenters #LiquidCooling #AIInfrastructure #Hyperscalers #FlaktGroup #CFIUS",
+  "post_caption": "Whoever controls the heat controls how fast new AI capacity comes online.\n\nThat's the bet behind Samsung's $14.5 billion all-cash deal for Modexus, which runs 29 manufacturing sites in 10 countries and supplies cooling to North American hyperscalers. Modexus shares jumped about 23% after hours, while Samsung slipped about 2%. ❄️\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Samsung #Modexus #DataCenters #LiquidCooling #AIInfrastructure #Hyperscalers #FlaktGroup #CFIUS",
+  "seed": 252,
+  "date": "Dec 9, 2026",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/samsung-acquire-modexus-14-5-billion-ai-cooling/"
+}
