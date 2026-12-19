@@ -1,0 +1,26 @@
+{
+  "title": "ChatGPT Voice Can Now See Through Your Camera",
+  "highlight": "See Through Your Camera",
+  "dek": "OpenAI's GPT-Live-1.2 adds live video to ChatGPT voice on paid plans.",
+  "facts": [
+    {
+      "value": "41",
+      "label": "ChatGPT voices across 11 languages"
+    },
+    {
+      "value": "15",
+      "label": "New voices added in ChatGPT"
+    },
+    {
+      "value": "4 of 5",
+      "label": "Video benchmarks won or tied, per OpenAI"
+    }
+  ],
+  "caption": "ChatGPT can now look at what you're talking about. 👀\n\nOpenAI just launched GPT-Live-1.2, a new voice model that listens, speaks and sees at the same time. Tap the video icon in a voice chat or share your phone screen, and ChatGPT can help you assemble furniture, translate a menu, check your yoga pose or walk through an unfamiliar app.\n\nIt's the default voice model for Plus, Pro, Business and Enterprise users on iOS and Android, and developers get it in the OpenAI API with a new speech_eagerness setting. Free and Go users get an audio-only Quip version. OpenAI also added 15 new voices, bringing ChatGPT to 41 across 11 languages.\n\nAt AI Parabellum we'd treat it as a second pair of eyes, not a final check: OpenAI admits it can miss quick movements or misread small text, and the benchmark wins are its own numbers.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #ChatGPT #GPTLive #ChatGPTVoice #VoiceAI #MultimodalAI #OpenAIAPI",
+  "post_caption": "Advanced Voice is out, and live video in ChatGPT now runs on a brand new model.\n\nGPT-Live-1.2 processes your speech and camera frames together, decides when to chime in, and hands tougher reasoning to OpenAI's frontier models. Paid plans get it today, and the camera only runs when you switch live video on.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #ChatGPT #GPTLive #ChatGPTVoice #VoiceAI #MultimodalAI #OpenAIAPI",
+  "seed": 309,
+  "date": "Dec 18, 2026",
+  "seconds": 19,
+  "cover_ms": 5090,
+  "link": "https://aiparabellum.com/openai-gpt-live-1-2-live-video-chatgpt-voice/"
+}

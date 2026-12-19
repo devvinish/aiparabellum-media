@@ -1,0 +1,26 @@
+{
+  "title": "Microsoft Moves Quantum-Safe Encryption Deadline to 2027 Over AI Risk",
+  "highlight": "2027",
+  "dek": "AI is finding flaws in encryption math faster, so Microsoft cut two years.",
+  "facts": [
+    {
+      "value": "End 2027",
+      "label": "New target, pulled forward from 2029"
+    },
+    {
+      "value": "Mar 15",
+      "label": "Chrome stops trusting certain TLS certs"
+    },
+    {
+      "value": "Mid-2027",
+      "label": "OpenAI and Anthropic switch to NIST PQC"
+    }
+  ],
+  "caption": "AI just made today's encryption look a lot less safe. 🔐\n\nMicrosoft is pulling its quantum-safe encryption deadline forward from 2029 to the end of 2027. The reason isn't only quantum computers anymore: frontier AI labs have shown AI can find new attacks on the math behind classical cryptography, which raises the odds a critical weakness surfaces sooner than expected.\n\nMicrosoft plans to move critical products to post-quantum and hybrid cryptography, joined the Linux Foundation's Post-Quantum Cryptography Alliance, and is adding crypto inventory tools to Security Exposure Management and GitHub code scanning. OpenAI and Anthropic say their unreleased models found encryption vulnerabilities too, and both aim to adopt NIST standards by mid-2027.\n\nEveryday users just need to keep devices updated. For IT teams, the message is start now: inventory your encryption, move to TLS 1.3 and isolate old systems. We're tracking every step of this shift at AI Parabellum.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Microsoft #PostQuantumCryptography #QuantumSafe #Cybersecurity #Encryption #OpenAI #Anthropic #NIST",
+  "post_caption": "The encryption upgrade is now on a clock, and AI helped set it. Microsoft wants its critical services on quantum-safe cryptography by end of 2027, two years earlier than planned, with a full roadmap promised for late January 2027.\n\nGoogle, OpenAI, Anthropic, Apple and others back faster post-quantum adoption too. Is your organization ready? ⏳\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Microsoft #PostQuantumCryptography #QuantumSafe #Cybersecurity #Encryption #OpenAI #Anthropic #NIST",
+  "seed": 311,
+  "date": "Dec 18, 2026",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/microsoft-quantum-safe-encryption-deadline-2027-ai-risk/"
+}

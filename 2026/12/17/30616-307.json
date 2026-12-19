@@ -1,0 +1,26 @@
+{
+  "title": "Cohere Launches North Code, a Secure AI Coding Platform",
+  "highlight": "North Code",
+  "dek": "Coding agents with security review on every pull request and model choice.",
+  "facts": [
+    {
+      "value": "Every PR",
+      "label": "Scanned for vulnerabilities before merge"
+    },
+    {
+      "value": "2027",
+      "label": "On-premises deployments planned to start"
+    },
+    {
+      "value": "January",
+      "label": "Cohere to share more on its cyber models"
+    }
+  ],
+  "caption": "Many big companies still use zero AI coding tools. Cohere wants to change that. 🔒\n\nThe Toronto-based AI company just launched North Code, an enterprise AI coding platform with coding agents, an automatic security review on every pull request, and admin controls over which models and tools developers can use. It's model independent, so teams can run models through their cloud provider, on their own servers, or via Cohere Model Vault, with every model call logged in an audit trail.\n\nThe target: governments, regulated industries and large corporations that can't send proprietary code to a provider's cloud. It's Cohere's play against Claude Code and OpenAI's Codex, built on tech from its recent Cubic acquisition. Note that the cyber model's vulnerability claims haven't been independently tested yet.\n\nWe're following the enterprise AI coding race closely at AI Parabellum. Would your security team approve this?\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Cohere #NorthCode #AICoding #CodingAgents #EnterpriseAI #Cybersecurity #ClaudeCode #DevTools",
+  "post_caption": "Security review on every single pull request, built right into the coding agent.\n\nThat's the pitch behind Cohere North Code, a new platform for regulated industries that need model choice, spending caps and full audit logs before letting AI touch their code. On-premises deployments are planned for 2027.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Cohere #NorthCode #AICoding #CodingAgents #EnterpriseAI #Cybersecurity #ClaudeCode #DevTools",
+  "seed": 307,
+  "date": "Dec 17, 2026",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/cohere-north-code-enterprise-ai-coding-platform/"
+}

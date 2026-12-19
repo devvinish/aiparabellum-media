@@ -1,0 +1,26 @@
+{
+  "title": "Four States Sue OpenAI, Anthropic to Halt Frontier AI Training",
+  "highlight": "Halt Frontier AI",
+  "dek": "A bipartisan group of attorneys general wants a court to pause advanced AI.",
+  "facts": [
+    {
+      "value": "4",
+      "label": "State AGs suing, 2 GOP and 2 Democrat"
+    },
+    {
+      "value": "110 pages",
+      "label": "Length of the federal complaint"
+    },
+    {
+      "value": "R.I.",
+      "label": "Federal court where the suit was filed"
+    }
+  ],
+  "caption": "Four states just asked a judge to hit pause on the world's most powerful AI. ⚖️\n\nAttorneys general from Rhode Island, New Mexico, Kentucky and New Hampshire filed a 110-page federal lawsuit naming OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba and others. They argue frontier AI models are an \"ultrahazardous activity\" and want development halted until the companies prove the models can be built safely. The suit also claims public nuisance, negligence and a child privacy violation.\n\nWhat makes it stand out: it's bipartisan, and it targets models still in testing, not just chatbots already on the market. That would mean outside oversight inside company labs.\n\nNo court has ruled yet, and ChatGPT and Claude work as normal today. We'll keep tracking the case at AI Parabellum as the AI labs respond.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #Anthropic #FrontierAI #AISafety #AIRegulation #AILawsuit #Google #Meta",
+  "post_caption": "AI safety has officially moved from white papers to the courtroom. Two Republican and two Democratic attorneys general are suing OpenAI, Anthropic, Google, Meta and more, saying the race to build frontier AI is like \"playing Russian roulette\" with residents' lives.\n\nThe claims are still untested and the companies haven't answered yet. Would a court-ordered pause change anything?\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #Anthropic #FrontierAI #AISafety #AIRegulation #AILawsuit #Google #Meta",
+  "seed": 302,
+  "date": "Dec 16, 2026",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/four-states-sue-ai-labs-halt-frontier-training/"
+}

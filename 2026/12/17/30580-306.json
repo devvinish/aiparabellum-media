@@ -1,0 +1,26 @@
+{
+  "title": "Stability AI Lets Anyone Train Stable Audio on Their Own Sound",
+  "highlight": "Their Own Sound",
+  "dek": "Signature Models beta turns your tracks into a custom AI audio model.",
+  "facts": [
+    {
+      "value": "14",
+      "label": "Signature Models you can blend at once"
+    },
+    {
+      "value": "5-10",
+      "label": "Minimum files recommended for training"
+    },
+    {
+      "value": "Beta",
+      "label": "On StableAudio.com and a new API"
+    }
+  ],
+  "caption": "Your sound, turned into your own AI model. No engineering degree required. 🎧\n\nStability AI just launched Stable Audio Signature Models, a beta feature that lets anyone fine-tune Stable Audio 3 on their own music or sound effects. Upload at least 5 to 10 files with one consistent sound, wait a few minutes to a few hours, pick the checkpoint you like best, and start generating new material in that style. You can even blend up to 14 models in a single generation.\n\nWhy it matters: custom LoRA training used to need GPUs and technical know-how. Now bedroom producers, sound designers and sample libraries can do it in an upload-and-wait flow. Stability AI says uploads are screened for copyrighted content and won't train its own models without express permission.\n\nWe're following every AI music launch like this at AI Parabellum. Would you train a model on your own sound?\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #StabilityAI #StableAudio #AIMusic #MusicProduction #GenerativeAudio #LoRA #SoundDesign #MusicTech",
+  "post_caption": "Stability AI wants millions of small audio models, each shaped by the artist who trained it.\n\nSignature Models lets you fine-tune Stable Audio 3 on audio you own, then blend styles at different strengths. It's live in beta on StableAudio.com, with an API for music apps and sample libraries. 🎶\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #StabilityAI #StableAudio #AIMusic #MusicProduction #GenerativeAudio #LoRA #SoundDesign #MusicTech",
+  "seed": 306,
+  "date": "Dec 17, 2026",
+  "seconds": 19,
+  "cover_ms": 5480,
+  "link": "https://aiparabellum.com/stability-ai-stable-audio-signature-models-custom-training/"
+}

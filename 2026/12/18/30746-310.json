@@ -1,0 +1,26 @@
+{
+  "title": "Google Launches Gemini Helium, a Faster, Cheaper Coding Model",
+  "highlight": "Gemini Helium",
+  "dek": "It replaces Gemini Hydrogen just a month later, at the same price.",
+  "facts": [
+    {
+      "value": "40%+",
+      "label": "Fewer output tokens than Hydrogen"
+    },
+    {
+      "value": "2x",
+      "label": "Faster coding turns at xhigh setting"
+    },
+    {
+      "value": "1M",
+      "label": "Token context window"
+    }
+  ],
+  "caption": "Google just replaced a model that's barely a month old. ⚡\n\nGemini Helium is the successor to Gemini Hydrogen, built for fast, high-volume work like coding agents, bug fixes and multi-step tasks. Google says it matches Hydrogen's top intelligence score while using over 40% fewer output tokens, cuts estimated coding costs by 20-30% and finishes coding turns up to twice as fast. It keeps a 1 million token context window and the same pricing: $1.50 per million input and $7.50 per million output tokens.\n\nWhy it matters: in Google Antigravity, a bigger model like Gemini Neon can plan while several Helium subagents do research and implementation in parallel. That's cheap, fast grunt work for AI coding. Most benchmarks are Google's own, so independent tests will tell the real story.\n\nWe're tracking the results at AI Parabellum. Helium is live now in the Gemini app, Google Search, the Gemini API and Google AI Studio.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Google #Gemini #GeminiHelium #GoogleDeepMind #AICoding #AIAgents #GoogleAntigravity #LLM",
+  "post_caption": "Same price, fewer tokens, faster agents. That's Google's pitch for Gemini Helium, the new default model for the Gemini agent and the direct successor to Gemini Hydrogen.\n\nDevelopers should compare cost per finished task, not just price per token: Google reports $1.25 per task on Arena's Agent Arena Index versus $2.42 for larger rivals. 🧪\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Google #Gemini #GeminiHelium #GoogleDeepMind #AICoding #AIAgents #GoogleAntigravity #LLM",
+  "seed": 310,
+  "date": "Dec 18, 2026",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/google-gemini-helium-launch-faster-cheaper-model/"
+}

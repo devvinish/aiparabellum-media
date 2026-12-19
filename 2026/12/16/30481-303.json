@@ -1,0 +1,26 @@
+{
+  "title": "SuperDial Raises $38.5M to Put AI Agents on Insurance Calls",
+  "highlight": "$38.5M",
+  "dek": "Its voice agents handle the hold-time grind of healthcare billing.",
+  "facts": [
+    {
+      "value": "$38.5M",
+      "label": "Series B of equity and venture debt"
+    },
+    {
+      "value": "10M+",
+      "label": "Calls its agents have made to insurers"
+    },
+    {
+      "value": "$50M+",
+      "label": "Total funding raised to date"
+    }
+  ],
+  "caption": "Your next call to an insurance company might be AI talking to AI 🤖\n\nSan Francisco startup SuperDial just raised $38.5 million in Series B funding, led by N47 with SignalFire joining and Customers Bank providing venture debt. Its healthcare AI voice agents handle insurance verification, prior authorization follow-ups, claim status checks and denial chasing. The agents check portals and APIs first and only pick up the phone when a real conversation is needed.\n\nWhy it matters: U.S. healthcare admin costs top $1 trillion a year, with over 1.5 billion calls just to check eligibility. SuperDial says its agents have already made 10M+ calls to insurers, and it's building an Agent-to-Agent approach so bots on both sides stop wasting minutes swapping data they already have.\n\nWe're tracking how AI agents are quietly taking over back-office work at AI Parabellum. Would you want to know if a bot handled your claim?\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #SuperDial #HealthcareAI #AIAgents #VoiceAI #HealthTech #StartupFunding #RevenueCycle #InsuranceTech",
+  "post_caption": "Sitting on hold with insurers is a $1 trillion problem, and investors just bet $38.5M that AI can fix it.\n\nSuperDial's voice agents work both sides of healthcare, from billing teams at Omega Healthcare to Guardian verifying provider networks. Next up: agents talking directly to agents. 📞\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #SuperDial #HealthcareAI #AIAgents #VoiceAI #HealthTech #StartupFunding #RevenueCycle #InsuranceTech",
+  "seed": 303,
+  "date": "Dec 16, 2026",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/superdial-raises-38m-healthcare-ai-voice-agents/"
+}

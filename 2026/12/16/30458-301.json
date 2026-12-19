@@ -1,0 +1,26 @@
+{
+  "title": "Meta's Data Center Push Falls Behind Its Own 2026 Target",
+  "highlight": "Falls Behind",
+  "dek": "A report says Meta could miss its 2.1 GW capacity goal by up to 40%.",
+  "facts": [
+    {
+      "value": "2.1 GW",
+      "label": "New capacity goal by end of 2026"
+    },
+    {
+      "value": "847 MW",
+      "label": "Projected shortfall in mid-October"
+    },
+    {
+      "value": "~300 MW",
+      "label": "Current shortfall, per one source"
+    }
+  ],
+  "caption": "Even Meta can't build AI data centers fast enough. ⚡\n\nA WIRED report based on internal documents and anonymous employees says Meta set a goal of bringing 2.1 gigawatts of new computing capacity online by the end of 2026. By mid-October, it was reportedly on track to miss that target by 847 megawatts, about 40 percent. Last-minute equipment spec changes, late purchase orders and supplier backlogs for electrical parts and fiber-optic cables were blamed. One source says the gap has since shrunk to roughly 300 megawatts.\n\nMeta pushes back. Infrastructure VP Dave Brown, who joined after 19 years at AWS, says the company hit the \"vast majority\" of a \"very aggressive\" goal and has already covered its own AI needs for the year.\n\nWhy it matters: Meta is starting to sell access to its AI models as a cloud service, and Mark Zuckerberg has floated renting out server capacity. Here at AI Parabellum, we think that makes every megawatt count, so developers may want a backup provider.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Meta #DataCenters #AIInfrastructure #CloudComputing #MarkZuckerberg #AICompute #BigTech",
+  "post_caption": "Meta aimed for 2.1 gigawatts of new AI compute by the end of 2026, and a new report says it reportedly fell far short in October. Meta disputes the framing and says it has met the \"vast majority\" of the goal.\n\nThe stakes are rising as Meta eyes a cloud business, amid leadership changes and an industry-wide scramble for chips and power.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Meta #DataCenters #AIInfrastructure #CloudComputing #MarkZuckerberg #AICompute #BigTech",
+  "seed": 301,
+  "date": "Dec 16, 2026",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/meta-misses-data-center-capacity-target-ai-cloud/"
+}

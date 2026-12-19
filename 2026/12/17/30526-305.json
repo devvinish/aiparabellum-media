@@ -1,0 +1,26 @@
+{
+  "title": "AI-Powered Hackers Breach Justice Department Alert System",
+  "highlight": "Justice Department",
+  "dek": "A Microsoft IIS flaw opened the door to dozens of US agencies.",
+  "facts": [
+    {
+      "value": "~80",
+      "label": "US government victims reported"
+    },
+    {
+      "value": "3,395",
+      "label": "Servers hit, per Huntress"
+    },
+    {
+      "value": "13 hours",
+      "label": "To compromise 81 US gov servers"
+    }
+  ],
+  "caption": "Hackers used AI to break into the US Justice Department, and they got caught because they left their own logs online. 🚨\n\nThe DOJ is investigating a breach of its emergency alert system, used to send crisis messages to staff. Israeli firm Gambit Security found logs from ARTEX, an AI-driven penetration testing framework, showing attackers copying files on December 10. Stolen data may include phone numbers and text messages of federal personnel, including law enforcement.\n\nThe way in was NemesIIS, a critical Microsoft IIS bug that lets attackers run code with a single web request, no login needed. Roughly 80 government victims have been named, including NASA, the Department of Energy and the US Patent and Trademark Office. Huntress counts at least 3,395 servers hit.\n\nAt AI Parabellum, we see the real lesson as speed: AI shrinks the gap between a patch and mass exploitation from weeks to hours. If you run Windows servers, patch now.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Cybersecurity #JusticeDepartment #Microsoft #IIS #AIHacking #DataBreach #GambitSecurity #CyberAttack",
+  "post_caption": "A tool built to help defenders test networks just helped attackers breach the Justice Department.\n\nUsing the AI framework ARTEX and an unpatched Microsoft IIS flaw, hackers hit the DOJ's emergency alert system and about 80 other US agencies, with 81 government servers compromised in under 13 hours. 🔐\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Cybersecurity #JusticeDepartment #Microsoft #IIS #AIHacking #DataBreach #GambitSecurity #CyberAttack",
+  "seed": 305,
+  "date": "Dec 17, 2026",
+  "seconds": 19,
+  "cover_ms": 4960,
+  "link": "https://aiparabellum.com/justice-department-breached-ai-powered-cyberattack-wave/"
+}

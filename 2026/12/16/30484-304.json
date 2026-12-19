@@ -1,0 +1,26 @@
+{
+  "title": "Bots Now Outnumber Humans on the Web, and Claude Leads AI Agents",
+  "highlight": "Claude Leads",
+  "dek": "Cloudflare's 2026 Year in Review says about 60% of page requests came from bots.",
+  "facts": [
+    {
+      "value": "~60%",
+      "label": "Share of HTML requests from bots"
+    },
+    {
+      "value": "~50%",
+      "label": "Claude's share of AI agent requests, Q4"
+    },
+    {
+      "value": "94%",
+      "label": "Growth in automated requests vs 27% human"
+    }
+  ],
+  "caption": "Most of the web's traffic is no longer human. 🤖\n\nCloudflare's Radar 2026 Year in Review found that about three in five HTML page requests on its network came from bots. People didn't leave. Human requests grew 27% on steady sites, but automated requests grew 94%. AI training crawlers even out-crawled Googlebot for much of the year.\n\nThe standout detail is that Anthropic's Claude passed OpenAI's ChatGPT among AI agents in September. By Q4, Claude averaged roughly half of all AI agent requests. That traffic usually means a real person asked an assistant to look something up or finish a task.\n\nAt AI Parabellum, we see this as a sign that AI assistants are becoming a normal way to reach the web. If you run a site, check whether your analytics separate bots from people, and review your robots.txt rules.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Cloudflare #Claude #Anthropic #ChatGPT #AIAgents #BotTraffic #WebCrawlers #OpenAI",
+  "post_caption": "Claude is now the busiest AI agent on the web, according to Cloudflare. It overtook ChatGPT in September and handled about half of AI agent requests by Q4.\n\nBots made up roughly 60% of page requests in 2026, so more of your site's visitors are now AI working on behalf of real people.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Cloudflare #Claude #Anthropic #ChatGPT #AIAgents #BotTraffic #WebCrawlers #OpenAI",
+  "seed": 304,
+  "date": "Dec 16, 2026",
+  "seconds": 20,
+  "cover_ms": 5610,
+  "link": "https://aiparabellum.com/cloudflare-bots-majority-web-traffic-claude-leads-ai-agents/"
+}

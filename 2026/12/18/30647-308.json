@@ -1,0 +1,26 @@
+{
+  "title": "Mistral 5 Nano and Flash Bring Big Power in Small Open Models",
+  "highlight": "Mistral 5",
+  "dek": "Two open-weight previews built with NVIDIA, available to download today.",
+  "facts": [
+    {
+      "value": "1 GPU",
+      "label": "Nano runs on a single NVIDIA Hopper GPU"
+    },
+    {
+      "value": "40.4",
+      "label": "Flash score on Artificial Analysis Index"
+    },
+    {
+      "value": "$0.105",
+      "label": "Nano input price per million tokens"
+    }
+  ],
+  "caption": "Mistral just put a 7B-active model on one GPU that it says beats Claude Haiku 5.5 🔥\n\nMistral AI previewed Mistral 5, a new open-weight family built with NVIDIA. First up are Nano (95B total, 7B active) and Flash (422B total, 24B active), both mixture-of-experts models. Mistral says Flash scores 40.4 on the Artificial Analysis Intelligence Index, level with the latest DeepSeek, GLM and Qwen open models while being much smaller.\n\nWhy it matters: the biggest models now pass a trillion parameters and are costly to host. Small, cheap open models let companies run AI in their own data centers. Nano is also pitched for cyber defense, with refusal rates of 97.7% to 100% on malicious-cyber tests. Weights are on Hugging Face and OpenRouter now.\n\nThese are Mistral's own preview numbers, so we at AI Parabellum are waiting for independent benchmarks and the January safety report.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #MistralAI #Mistral5 #OpenWeights #OpenSourceAI #NVIDIA #LLM #HuggingFace #CyberSecurity",
+  "post_caption": "The heir to Mistral 7B is here, and it fits on one NVIDIA Hopper GPU.\n\nMistral 5 Nano and Flash are open-weight previews priced from $0.105 per million input tokens, aimed at coding, agents and cyber defense. Treat the benchmark claims as claims until outside testers weigh in.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #MistralAI #Mistral5 #OpenWeights #OpenSourceAI #NVIDIA #LLM #HuggingFace #CyberSecurity",
+  "seed": 308,
+  "date": "Dec 17, 2026",
+  "seconds": 20,
+  "cover_ms": 5610,
+  "link": "https://aiparabellum.com/mistral-5-nano-flash-open-weight-models-nvidia/"
+}

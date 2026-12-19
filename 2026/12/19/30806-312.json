@@ -1,0 +1,26 @@
+{
+  "title": "Anthropic Will Block Pretraining Research on Its Next Opus Model",
+  "highlight": "Block Pretraining Research",
+  "dek": "Claude will refuse LLM pretraining help, but earlier models stay available.",
+  "facts": [
+    {
+      "value": "6+ weeks",
+      "label": "Delay to Anthropic's next pretraining run"
+    },
+    {
+      "value": "14 days",
+      "label": "Wait being tested before research use"
+    },
+    {
+      "value": "60-90 days",
+      "label": "Waiting periods Anthropic backs in law"
+    }
+  ],
+  "caption": "Anthropic is choosing to limit something it sells. 🛑\n\nStarting with the next Opus model, Claude will refuse requests tied to LLM pretraining research, the first stage of building large language models. Co-founder and Responsible Scaling Officer Sam McCandlish says the goal is to keep released models from moving far past Claude Opus 5.5 in this area. Blocks are visible, and you can fall back to an earlier Claude model. Everyday coding and non-LLM machine learning, like fraud prevention or recommendation systems, aren't targeted.\n\nThe worry is compute multipliers: algorithm tricks that let models reach the same level with fewer chips. Anthropic says AI may soon find in hours what took humans a year, which could help people skip safety refusals, let AI outpace human control, or help authoritarian rivals catch up.\n\nAnthropic admits its internal models keep these abilities, and it says it would prefer binding rules for every frontier lab. We're tracking how rivals respond here at AI Parabellum.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #ClaudeOpus #AISafety #LLM #MachineLearning #AIRegulation #ResponsibleAI",
+  "post_caption": "Want Claude's help training your own LLM? The next Opus model will say no.\n\nAnthropic is expanding its AI research safeguards to block pretraining work, arguing that fast, uncontrolled AI progress is a bigger risk than lost business. Regular coding and classic ML stay untouched.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #ClaudeOpus #AISafety #LLM #MachineLearning #AIRegulation #ResponsibleAI",
+  "seed": 312,
+  "date": "Dec 19, 2026",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/anthropic-blocks-pretraining-research-next-opus-model/"
+}
