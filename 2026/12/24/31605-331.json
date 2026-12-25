@@ -1,0 +1,26 @@
+{
+  "title": "India Weighs New AI Law, From Safety Tests to AI Agents",
+  "highlight": "New AI Law",
+  "dek": "MeitY's draft paper asks the public how India should regulate AI.",
+  "facts": [
+    {
+      "value": "26",
+      "label": "Questions asked in the consultation paper"
+    },
+    {
+      "value": "15",
+      "label": "Guiding principles proposed by MeitY"
+    },
+    {
+      "value": "Jan 31",
+      "label": "2027 deadline to send public comments"
+    }
+  ],
+  "caption": "India just asked the public a big question: does it need its own AI law? 🇮🇳\n\nOn December 24, 2026, MeitY released a 20-page draft titled \"Regulatory Framework for Artificial Intelligence in India.\" It proposes 15 guiding principles, asks 26 questions and flags six harm areas, from scams and deepfakes to privacy, fairness and accountability. The guiding idea is \"Innovation over Restraint\": light rules for low-risk uses, stronger safeguards for systems that threaten safety, rights or jobs.\n\nAI agents get special attention, with ideas like verifiable agent identity, revocable permissions, action logs and human approval for big actions. The paper also asks whether advanced models should face mandatory safety tests before release, possibly run by the IndiaAI Safety Institute, and whether overseas AI providers should name a representative in India.\n\nNothing is binding yet, and comments are open until January 31, 2027. We're tracking how it unfolds at AI Parabellum. Should India write a dedicated AI law?\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #IndiaAI #MeitY #AIRegulation #AIAgents #AISafety #AIPolicy #DigitalIndia",
+  "post_caption": "Who takes the blame when an AI agent makes a payment you never approved? India's new draft says it can't be the software.\n\nMeitY's consultation paper suggests that companies that fine-tune or rebrand a model may inherit the original provider's duties, and that \"the AI did it\" won't excuse anyone. Feedback closes January 31, 2027.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #IndiaAI #MeitY #AIRegulation #AIAgents #AISafety #AIPolicy #DigitalIndia",
+  "seed": 331,
+  "date": "Dec 24, 2026",
+  "seconds": 20,
+  "cover_ms": 5610,
+  "link": "https://aiparabellum.com/india-ai-regulation-consultation-paper-meity-safety-tests/"
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Rabbit R1 Reborn With OS3 as a Voice Remote for AI Agents",
+  "highlight": "Rabbit R1",
+  "dek": "The orange handheld now directs AI agents running on your own computers.",
+  "facts": [
+    {
+      "value": "20",
+      "label": "Devices you can link on one account"
+    },
+    {
+      "value": "30-40 hrs",
+      "label": "R1 standby battery, up from six"
+    },
+    {
+      "value": "$20/mo",
+      "label": "Starting price for hosted model plans"
+    }
+  ],
+  "caption": "Remember the Rabbit R1? The orange gadget everyone wrote off is getting a second life 🐰\n\nRabbit just brought OS3, its \"agentic operating system,\" to the R1. Instead of acting as a standalone assistant, the R1 becomes a push-to-talk remote for AI agents (called Rabbits) running on up to 20 of your Macs, Windows or Linux machines, with access to the files and apps on each. You can use Rabbit's hosted model, your own API key or a local model, and standby battery jumps to 30-40 hours.\n\nThere's also vibe-coding: describe an app or game in plain language, add rough sketches and it runs natively on the R1. CEO Jesse Lyu says inventory is limited, and OS3's reception will decide whether more units get made.\n\nWe're following the local AI agents race daily at AI Parabellum. Would you give the R1 another shot?\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #RabbitR1 #Rabbit #OS3 #AIAgents #AgenticAI #LocalAI #VibeCoding #AIGadgets",
+  "post_caption": "Rabbit isn't giving up on the R1. With OS3, the $199 handheld turns into a voice remote that sends AI agents to work on your own computers while you're away from your desk.\n\nThe catch: you need OS3 set up on a computer first, and agents get real access to your files, so connect folders carefully.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #RabbitR1 #Rabbit #OS3 #AIAgents #AgenticAI #LocalAI #VibeCoding #AIGadgets",
+  "seed": 332,
+  "date": "Dec 24, 2026",
+  "seconds": 20,
+  "cover_ms": 5610,
+  "link": "https://aiparabellum.com/rabbit-r1-os3-update-brings-ai-agents/"
+}

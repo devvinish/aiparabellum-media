@@ -1,0 +1,26 @@
+{
+  "title": "Trump Says He Will Sign AI Chip Export Bill Aimed at China",
+  "highlight": "Will Sign",
+  "dek": "No veto, despite his warning the rules could spark a trade war with China.",
+  "facts": [
+    {
+      "value": "0",
+      "label": "Recorded opposition in Congress"
+    },
+    {
+      "value": "-1.5%",
+      "label": "ASML's close after Trump's remarks"
+    },
+    {
+      "value": "Monday",
+      "label": "House passed it, a day after the Senate"
+    }
+  ],
+  "caption": "A day after hinting at a veto, Trump just reversed course on AI chips. 🇺🇸\n\nPresident Trump says he will sign the Export Controls Modernization Act, the AI chip export controls bill Congress passed with no recorded opposition. \"I think it's a bill that can cause lots of problems but I'm going to sign it,\" he said. The bill would require location verification for some AI chips sold overseas, tighten limits on chipmaking equipment going to China, and allow sanctions on foreign firms caught copying U.S. AI models.\n\nWhy it matters: China's foreign ministry is promising firm countermeasures, possibly on rare earths, just as a U.S.-China trade truce was extended. Chip stocks like ASML, Intel, AMD and Micron slipped, while Nvidia ended slightly higher.\n\nWe're tracking every step of this chip fight at AI Parabellum. The bill isn't law until Trump actually signs it.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #ChipExportControls #Trump #China #Nvidia #ASML #Semiconductors #TradeWar #RareEarths",
+  "post_caption": "The veto question looks settled: Trump says the AI chip export controls bill will get his signature, even though he openly dislikes it.\n\nNext up is Beijing, which has threatened to retaliate, and a year of Commerce Department rulemaking on chip tracking and Nvidia-class hardware sales.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #ChipExportControls #Trump #China #Nvidia #ASML #Semiconductors #TradeWar #RareEarths",
+  "seed": 334,
+  "date": "Dec 24, 2026",
+  "seconds": 20,
+  "cover_ms": 5610,
+  "link": "https://aiparabellum.com/trump-will-sign-ai-chip-export-controls-bill/"
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Valthos Launches Cypress-1 to Spot Risky Viral Variants",
+  "highlight": "Cypress-1",
+  "dek": "A biosecurity AI that judges a new virus variant from a single sequence.",
+  "facts": [
+    {
+      "value": "0.703",
+      "label": "AUROC on fitness-boosting mutations"
+    },
+    {
+      "value": "53 min",
+      "label": "Grove threat assessment on edge hardware"
+    },
+    {
+      "value": "0",
+      "label": "Public weight releases, ever, per Valthos"
+    }
+  ],
+  "caption": "Sequencing a virus takes hours. Figuring out if it's dangerous can take months. 🧬\n\nBiosecurity lab Valthos just launched Cypress-1, a biological language model built on ESM-2 and trained on viruses that infect animals and people. From one unfamiliar sequence, it flags mutations that could make a virus fitter, finds stable protein sites for tests and treatments, and checks whether a virus looks compatible with human hosts.\n\nIn company benchmarks it edged out rivals like Tranception and ESM-2, though some margins are small and results aren't independently verified yet. It also plugs into Valthos's Grove biodefense platform and runs on offline edge hardware.\n\nThe weights will never be published. Only biosecurity partners, including US government teams, get access. We're following how AI biosecurity tools like this evolve here at AI Parabellum.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Valthos #Cypress1 #Biosecurity #AIBiology #ProteinLanguageModel #DARPA #Biodefense #PandemicPreparedness",
+  "post_caption": "What if one viral gene sequence were enough to judge the risk of a new outbreak? That's the bet behind Valthos's Cypress-1, a restricted-access AI model for biodefense teams.\n\nEarly scores look promising, but the hardest problems, like forecasting which lineages spread, are still open. 🦠\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Valthos #Cypress1 #Biosecurity #AIBiology #ProteinLanguageModel #DARPA #Biodefense #PandemicPreparedness",
+  "seed": 330,
+  "date": "Dec 24, 2026",
+  "seconds": 19,
+  "cover_ms": 5090,
+  "link": "https://aiparabellum.com/valthos-cypress-1-biology-model-viral-variants/"
+}

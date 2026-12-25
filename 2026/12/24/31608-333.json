@@ -1,0 +1,26 @@
+{
+  "title": "Pentagon's 2026 Cyber Strategy Puts AI at the Center",
+  "highlight": "AI at the Center",
+  "dek": "AI is both a weapon and a target in the military's new cyber plan.",
+  "facts": [
+    {
+      "value": "3",
+      "label": "Core priorities in the strategy"
+    },
+    {
+      "value": "2.0",
+      "label": "Cyber Command model for talent"
+    },
+    {
+      "value": "CEaaS",
+      "label": "Cyber Effects as a Service from industry"
+    }
+  ],
+  "caption": "The Pentagon just admitted slowing hackers down isn't enough anymore. 🛡️\n\nThe Department of Defense released an unclassified summary of its 2026 cyber strategy, signed off by Defense Secretary Pete Hegseth, and AI runs through every part of it. The plan calls for automated defenses and threat hunting at \"machine speed,\" cyber operators working alongside AI agents, and real-time anomaly detection across military networks.\n\nIt also treats AI itself as a target. The strategy warns adversaries will try to steal, manipulate or copy frontier models, so models, training data and compute are now assets worth defending. The Pentagon also wants private tech companies to deliver \"Cyber Effects as a Service\" instead of traditional contractor tools.\n\nAt AI Parabellum, we see this as a clear signal: AI-driven cyberattacks are a present-day problem, not a future one. Patch your systems and protect your AI models.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Pentagon #Cybersecurity #CyberStrategy #AISecurity #CyberCommand #FrontierAI #NationalSecurity #DefenseTech",
+  "post_caption": "AI is now both the weapon and the target in US military cyber planning.\n\nThe Pentagon's new cyber strategy pushes AI-powered defense, tighter protection for frontier models and data, and outcome-based deals with tech companies under the Cyber Command 2.0 approach.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Pentagon #Cybersecurity #CyberStrategy #AISecurity #CyberCommand #FrontierAI #NationalSecurity #DefenseTech",
+  "seed": 333,
+  "date": "Dec 24, 2026",
+  "seconds": 19,
+  "cover_ms": 5220,
+  "link": "https://aiparabellum.com/pentagon-2026-cyber-strategy-ai-frontier-models-defense/"
+}

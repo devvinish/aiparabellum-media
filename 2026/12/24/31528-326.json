@@ -1,0 +1,26 @@
+{
+  "title": "Claude Writes a 77-Million-Line Lean Library for Quantum Topology",
+  "highlight": "Lean Library",
+  "dek": "Anthropic and math professor David Jordan built a trusted formal math library.",
+  "facts": [
+    {
+      "value": "421",
+      "label": "Pinnacle results, theorems and conjectures"
+    },
+    {
+      "value": "24,957",
+      "label": "Definitions checked in Lean"
+    },
+    {
+      "value": "~1%",
+      "label": "Error rate found in outside AI libraries"
+    }
+  ],
+  "caption": "Claude just wrote about 77 million lines of computer-checked math. 🧮\n\nAnthropic teamed up with quantum topologist David Jordan to build a \"golden library\" in Lean, a programming language where a computer verifies every step of a proof. It covers 421 pinnacle results in quantum topology, 1,819 supporting theorems and nearly 25,000 definitions.\n\nThe twist: Jordan says proofs aren't the real risk, definitions are. A faulty definition can make a theorem true for free. In a spot check of six outside AI-generated libraries, about 1% of sampled items had critical or major errors. So the Claude agents split into roles: a cataloger writes tests, an author writes proofs, a referee plants deliberate errors, and an auditor hunts for mistakes.\n\nHere at AI Parabellum, we think the lesson reaches beyond math: never let one AI grade its own work, and test whether your checks actually catch problems.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #LeanProver #FormalMath #QuantumTopology #AIAgents #MathAI #AIResearch",
+  "post_caption": "What if the biggest danger in AI-generated math isn't the proofs, but the definitions?\n\nThat question drove Anthropic and David Jordan to build a Claude-written Lean library with separate writer, referee and auditor agents, planted errors and rich examples, so mathematicians can trust it, not just compile it.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #LeanProver #FormalMath #QuantumTopology #AIAgents #MathAI #AIResearch",
+  "seed": 326,
+  "date": "Dec 23, 2026",
+  "seconds": 19,
+  "cover_ms": 5220,
+  "link": "https://aiparabellum.com/anthropic-claude-golden-library-lean-mathematics/"
+}

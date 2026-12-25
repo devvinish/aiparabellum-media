@@ -1,0 +1,26 @@
+{
+  "title": "Claude Opus 5.6 Math Safeguards Frustrate Mathematicians",
+  "highlight": "Math Safeguards",
+  "dek": "Anthropic admits its new cryptography filters are deliberately strict for now.",
+  "facts": [
+    {
+      "value": "~50%",
+      "label": "MathArena questions refused in a test"
+    },
+    {
+      "value": "20+",
+      "label": "Old chats an MIT professor saw blocked"
+    },
+    {
+      "value": "Opus 5.5",
+      "label": "Older model blocked requests fall back to"
+    }
+  ],
+  "caption": "Mathematicians say Anthropic's newest Claude model won't do their math. 🧮\n\nJust days after launch, researchers report that Claude Opus 5.6 and Sonnet 5.6 refuse questions in number theory, cryptography, complexity theory and quantum algorithms. The refusals come from new cryptanalysis safeguards. An ETH Zurich PhD student found Opus 5.6 refused about half of the MathArena benchmark questions, even though almost none involved cryptography. Some researchers are calling it research censorship.\n\nAnthropic says the filters are deliberately strict because a very capable model could help break the encryption behind payments and private messages. The company plans to cut false positives and narrow the scope, but has given no timeline. Most blocked requests get quietly redirected to Opus 5.5 instead.\n\nAt AI Parabellum, we see this as a clear example of how hard AI safety gets when real risks overlap with honest research. If you use Claude for math, check which model actually answered you.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #ClaudeOpus #AISafety #Cryptography #Mathematics #NumberTheory #MathArena",
+  "post_caption": "Ask Claude Opus 5.6 about arithmetic geometry and you might get bumped down to Opus 5.5 without noticing.\n\nAnthropic's new cryptography safeguards are catching far more than encryption work, and the company admits it chose to block too much now and loosen later. Everyday coding and writing should be largely unaffected.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #ClaudeOpus #AISafety #Cryptography #Mathematics #NumberTheory #MathArena",
+  "seed": 325,
+  "date": "Dec 23, 2026",
+  "seconds": 19,
+  "cover_ms": 4960,
+  "link": "https://aiparabellum.com/claude-opus-5-6-math-safeguards-mathematicians-complain/"
+}

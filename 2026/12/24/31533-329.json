@@ -1,0 +1,26 @@
+{
+  "title": "ChatGPT Can Now Generate Sound Effects, Music and Speech",
+  "highlight": "Generate Sound",
+  "dek": "OpenAI adds text-to-audio to ChatGPT and Codex for paid users.",
+  "facts": [
+    {
+      "value": "Go+",
+      "label": "Paid plans that get sound generation"
+    },
+    {
+      "value": "96.3%",
+      "label": "Self-harm violations blocked in tests"
+    },
+    {
+      "value": "SynthID",
+      "label": "Hidden watermark in every audio clip"
+    }
+  ],
+  "caption": "Describe a sound in words, and ChatGPT will now make it for you. 🎧\n\nOpenAI has added sound generation to ChatGPT and Codex. Type what you want to hear, like rain under a scene with thunder timed to a flash, and you get stereo audio back. It covers sound effects, ambience, instrumental music and speech from a script, and you can fix it by asking in plain words.\n\nIt's on all paid plans from Go up, on web and desktop, but only with Work with higher reasoning turned on. No lyrics or singing, no artist styles, no voice cloning, and no API access yet. Every clip carries a hidden SynthID watermark.\n\nFor video makers, animators and game devs, this could replace a sound library. We're following how it holds up at AI Parabellum.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #ChatGPT #Codex #AIAudio #SoundDesign #TextToAudio #GenerativeAI #SynthID",
+  "post_caption": "Footsteps, thunder, background music and narration, now made from a text prompt inside ChatGPT.\n\nOpenAI's new audio model is live for paid users, with two safety filters on every request and an inaudible watermark on each clip. Full songs and voice cloning are off the table.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #ChatGPT #Codex #AIAudio #SoundDesign #TextToAudio #GenerativeAI #SynthID",
+  "seed": 329,
+  "date": "Dec 24, 2026",
+  "seconds": 19,
+  "cover_ms": 5220,
+  "link": "https://aiparabellum.com/openai-adds-ai-sound-generation-chatgpt-codex/"
+}
