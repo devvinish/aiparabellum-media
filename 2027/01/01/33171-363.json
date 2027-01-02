@@ -1,0 +1,26 @@
+{
+  "title": "Claude Now Checks Your Age Before First Chat in 3 US States",
+  "highlight": "Checks Your Age",
+  "dek": "New Claude users in CA, CO and NY may need email, selfie or ID checks.",
+  "facts": [
+    {
+      "value": "Jan 1 2027",
+      "label": "Date the new signup age checks begin"
+    },
+    {
+      "value": "18+",
+      "label": "Minimum age to use Claude"
+    },
+    {
+      "value": "3 tries",
+      "label": "Age check retakes allowed in 24 hours"
+    }
+  ],
+  "caption": "Your first message to Claude might now come with an age check 🪪\n\nAnthropic says some new Claude accounts in California, Colorado and New York may have to verify they're 18+ starting January 1, 2027, in response to new state regulations. It starts quietly: your email is shared with verification company Persona. If that's not enough, you may be asked for a selfie, then a passport, driver's license or state ID.\n\nAnthropic says selfies and IDs go to the provider, not to Anthropic, and get deleted after the check. Fail it and your account goes on hold, but you get three tries in 24 hours, a review option, and a full refund if you paid on web or desktop.\n\nAt AI Parabellum we're watching age verification become the next big battleground for AI chatbots. Would you hand over a selfie to use an AI assistant?\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Claude #Anthropic #AgeVerification #Persona #AIPrivacy #AIRegulation #OnlineSafety #Chatbots",
+  "post_caption": "Signing up for Claude in California, Colorado or New York? Keep your ID handy.\n\nFrom January 1, 2027, Anthropic may run some new users through an email, selfie or photo ID check via Persona before they can start chatting. Existing accounts without underage signals aren't the target.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Claude #Anthropic #AgeVerification #Persona #AIPrivacy #AIRegulation #OnlineSafety #Chatbots",
+  "seed": 363,
+  "date": "Jan 1, 2027",
+  "seconds": 20,
+  "cover_ms": 5610,
+  "link": "https://aiparabellum.com/claude-age-checks-new-accounts-california-colorado-new-york/"
+}

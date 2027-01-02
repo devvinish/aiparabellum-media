@@ -1,0 +1,26 @@
+{
+  "title": "Claude Users Sue Anthropic Over Chat Titles Sent to Sift",
+  "highlight": "Sue Anthropic",
+  "dek": "A proposed class action says chat titles exposed health and money worries.",
+  "facts": [
+    {
+      "value": "Jan 1 2027",
+      "label": "Ramirez v. Anthropic filed in N. California"
+    },
+    {
+      "value": "$5,000",
+      "label": "Sought per violation under California law"
+    },
+    {
+      "value": "7",
+      "label": "Legal claims, including wiretap claims"
+    }
+  ],
+  "caption": "Your Claude chat titles may have said more about you than you think. ⚖️\n\nTwo Claude users have filed a proposed class action, Ramirez v. Anthropic, one day after Anthropic admitted it sent chat titles to the fraud-detection vendor Sift by mistake. The complaint says titles like \"B12 and pins and needles relief\" revealed private details about health, money and relationships, and that they were sent along with account identifiers and device data.\n\nThe suit lists seven claims, including state and federal wiretap violations, and asks for damages plus a ban on sharing chat contents or location without clear consent. These are allegations only, and no court has ruled yet.\n\nAt AI Parabellum we're tracking this alongside the earlier Umber Finch case. For now, update your Claude apps, check location access, and consider renaming sensitive chats.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #ClaudeAI #Sift #DataPrivacy #ClassAction #AIPrivacy #TechLawsuit",
+  "post_caption": "Can a chat title be as private as the chat itself? That's the question a new lawsuit puts to Anthropic.\n\nThe plaintiffs say Claude titles shared with Sift from about June 2024 to December 2026 gave away sensitive worries, and they want the data deleted and the sharing stopped. Anthropic has not yet answered in court.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #ClaudeAI #Sift #DataPrivacy #ClassAction #AIPrivacy #TechLawsuit",
+  "seed": 364,
+  "date": "Jan 2, 2027",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/claude-users-sue-anthropic-chat-titles-sift/"
+}

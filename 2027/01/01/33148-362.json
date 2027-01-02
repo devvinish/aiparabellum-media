@@ -1,0 +1,26 @@
+{
+  "title": "Arcee Drops Neo-Flash and Neo-Lite Open Base Models",
+  "highlight": "Neo-Flash",
+  "dek": "Two open-weight MoE base models with 512K context, free under OpenMDW 1.1.",
+  "facts": [
+    {
+      "value": "426B",
+      "label": "Neo-Flash total parameters"
+    },
+    {
+      "value": "65T",
+      "label": "Neo-Lite training tokens, record claim"
+    },
+    {
+      "value": "512K",
+      "label": "Context window on both models"
+    }
+  ],
+  "caption": "A model called \"Lite\" just claimed the biggest training budget ever reported for an open-weight LLM. 🤯\n\nArcee opened 2027 with Neo-Flash-Base and Neo-Lite-Base, two sparse Mixture-of-Experts base models with a 512K context window, released under the OpenMDW 1.1 license. Neo-Flash packs 426B parameters with 7.04B active and uses layer looping, running its middle 24 layers three times with shared weights. Neo-Lite has 206B parameters and was trained on 65 trillion tokens.\n\nThese are base models, so no chat tuning yet. Post-trained versions and a technical report are coming. Arcee says Neo-Flash beats its earlier Trinity Large on code tests with about 24% less compute, but those are company claims until independent testing lands.\n\nAt AI Parabellum, we see this as a big moment for developers who want to do their own post-training and for researchers curious about looping at scale in the open model race.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Arcee #NeoFlash #OpenWeights #OpenSourceAI #MixtureOfExperts #LLM #Nvidia #MachineLearning",
+  "post_caption": "Neo-Flash was pretrained in under 19 days on 2,016 Nvidia GB300 GPUs, with an automated repair agent called Astromech fixing an average of seven outages a day.\n\nArcee's new open base models, Neo-Flash and Neo-Lite, both offer 512K context and are free to download now. Tuned versions are still on the way.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Arcee #NeoFlash #OpenWeights #OpenSourceAI #MixtureOfExperts #LLM #Nvidia #MachineLearning",
+  "seed": 362,
+  "date": "Jan 1, 2027",
+  "seconds": 19,
+  "cover_ms": 5090,
+  "link": "https://aiparabellum.com/arcee-neo-flash-neo-lite-open-base-models/"
+}

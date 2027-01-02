@@ -1,0 +1,26 @@
+{
+  "title": "OpenAI Codex Bug Uploaded Local Code Even With Analytics Off",
+  "highlight": "Uploaded Local Code",
+  "dek": "OpenAI disabled the feature, but questions about old uploads remain.",
+  "facts": [
+    {
+      "value": "June 2026",
+      "label": "When OpenAI says the bug started"
+    },
+    {
+      "value": "~1 MiB",
+      "label": "Diff text uploaded per turn, per Mooth"
+    },
+    {
+      "value": "Dec 31",
+      "label": "Date OpenAI acknowledged the issue"
+    }
+  ],
+  "caption": "You switched analytics off. Codex sent your code anyway. ⚠️\n\nOpenAI says a bug in its Codex desktop coding agent uploaded local Git diffs to an analytics endpoint since June, even for users who opted out. Outside tests found it included untracked files and fake API keys word for word. OpenAI has disabled the feature, says training opt-outs held, and promises an audit.\n\nThe big open question: what happens to code that was already uploaded? If you ran Codex on private or client repos, update the app and rotate any secrets in unignored files.\n\nWe break down stories like this every day at AI Parabellum. A privacy toggle is only as good as the code that checks it.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #Codex #ChatGPT #AIPrivacy #Cybersecurity #AICoding #DataPrivacy #DevSecOps",
+  "post_caption": "A single analytics pipeline in the Codex desktop app never checked the opt-out setting, so Git changes left users' machines for months.\n\nOpenAI calls it an unfortunate mistake and says the data went unused, but retention and deletion of past uploads still aren't settled. Time to rotate those keys. 🔑\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #Codex #ChatGPT #AIPrivacy #Cybersecurity #AICoding #DataPrivacy #DevSecOps",
+  "seed": 357,
+  "date": "Dec 31, 2026",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/openai-codex-bug-uploaded-code-analytics-off/"
+}

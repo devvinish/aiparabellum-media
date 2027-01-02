@@ -1,0 +1,26 @@
+{
+  "title": "Virginia Declares State of Emergency Over AI-Driven Cyberattacks",
+  "highlight": "State of Emergency",
+  "dek": "National Guard activated after Christmas attacks hit state agencies.",
+  "facts": [
+    {
+      "value": "$12M",
+      "label": "Emergency funding for the cyber response"
+    },
+    {
+      "value": "5th",
+      "label": "State to declare a cyber emergency in Dec"
+    },
+    {
+      "value": "45 days",
+      "label": "How long the order lasts unless changed"
+    }
+  ],
+  "caption": "A state of emergency, usually saved for hurricanes and floods, is now being used against hackers. 🚨\n\nVirginia Governor Abigail Spanberger signed Executive Order 27 on December 31 after cyberattacks hit state agencies on Christmas Eve and Christmas Day. Department of Social Services systems like CommonHelp were affected, and so was the vendor behind Go Outdoors Virginia. The order puts National Guard members on active duty for cybersecurity and frees up to $12 million for the response.\n\nThe governor's office says artificial intelligence is making attacks faster and bigger, citing a 3,000% global jump in incident-response calls since December 1. It hasn't shown exactly how AI was used in these attacks, though. Virginia is the fifth state to declare a cyber emergency this month, after Maryland, Missouri, Kansas and Wyoming.\n\nWe're following AI cybersecurity closely at AI Parabellum. If you use state services, turn on multi-factor authentication and watch out for scam messages about benefits.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Cybersecurity #Virginia #NationalGuard #AISecurity #Cyberattack #StateOfEmergency #AbigailSpanberger #AIThreats",
+  "post_caption": "Five states, one month, one shared fear: AI-powered cyberattacks.\n\nVirginia just joined Maryland, Missouri, Kansas and Wyoming in declaring a cyber state of emergency, deploying the National Guard and up to $12 million after attacks on Social Services and Wildlife Resources systems over Christmas. 🛡️\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Cybersecurity #Virginia #NationalGuard #AISecurity #Cyberattack #StateOfEmergency #AbigailSpanberger #AIThreats",
+  "seed": 358,
+  "date": "Dec 31, 2026",
+  "seconds": 19,
+  "cover_ms": 5090,
+  "link": "https://aiparabellum.com/virginia-state-of-emergency-ai-cyberattacks/"
+}

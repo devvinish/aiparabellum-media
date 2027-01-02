@@ -1,0 +1,26 @@
+{
+  "title": "Tesla's Optimus Gen 3 Plays Soccer With No Remote Control",
+  "highlight": "Optimus Gen 3",
+  "dek": "Tesla says the humanoid runs only on its own cameras and onboard AI.",
+  "facts": [
+    {
+      "value": "Dec 31",
+      "label": "Date Tesla posted the Gen 3 reveal"
+    },
+    {
+      "value": "5",
+      "label": "Jointed fingers on each robot hand"
+    },
+    {
+      "value": "Late 2027",
+      "label": "Musk's target for outside deliveries"
+    }
+  ],
+  "caption": "Two humanoid robots just played a full soccer match, and Tesla says no human was steering them. ⚽\n\nTesla revealed Optimus Gen 3 in a video filmed at its Palo Alto engineering HQ. The robots play one-on-one soccer, climb a dirt slope, carry a couch together, and sort fruit, bottles and boxes into bins. Tesla says it is all done without teleoperation, using only onboard cameras and AI compute.\n\nWhy it matters: robot demos often hide a person at the controls. Tesla is making the no-teleop claim up front, but outsiders haven't verified it yet, and there's no price, specs or firm release date. Elon Musk has targeted outside deliveries by late 2027.\n\nAt AI Parabellum, we think the real test is a long, unedited shift in a working factory. Until then, enjoy the match, but watch for independent proof.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Tesla #Optimus #TeslaOptimus #HumanoidRobots #Robotics #ElonMusk #EmbodiedAI",
+  "post_caption": "No remote, no hidden operator, at least according to Tesla. Optimus Gen 3 is sleeker than Gen 2, has five-fingered hands that can twist a bolt, and learns to recover from mistakes in what Tesla calls the Optimus Academy.\n\nIt's not for sale yet, and independent testing hasn't been reported. Impressive demo or real progress? 🤖\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Tesla #Optimus #TeslaOptimus #HumanoidRobots #Robotics #ElonMusk #EmbodiedAI",
+  "seed": 355,
+  "date": "Dec 31, 2026",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/tesla-optimus-gen-3-autonomous-video-no-teleop/"
+}

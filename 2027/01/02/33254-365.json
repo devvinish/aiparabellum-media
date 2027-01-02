@@ -1,0 +1,26 @@
+{
+  "title": "US AI Chip Export Law Takes Effect Without Trump's Signature",
+  "highlight": "Without Trump's Signature",
+  "dek": "Tighter limits on AI chip sales to China are now law, with deadlines ahead.",
+  "facts": [
+    {
+      "value": "50%",
+      "label": "China shipment cap vs. US customer volume"
+    },
+    {
+      "value": "150 days",
+      "label": "For allies to match chip tool limits"
+    },
+    {
+      "value": "Jan 2",
+      "label": "Date the law took effect unsigned"
+    }
+  ],
+  "caption": "A major AI chip law just became reality, and the president never signed it.\n\nThe Export Controls Modernization Act of 2026 took effect on January 2 after Trump let it pass without signing or vetoing it. Congress passed it unanimously in December after an Nvidia chip smuggling scandal. It requires licenses for advanced data center chips headed to China, caps shipments at 50% of what US customers get, and mandates denials for some buyers. It doesn't require kill switches or end all chip trade.\n\nAllies are in the spotlight too. The Netherlands and Japan have 150 days to match limits on chipmaking tools, putting ASML and Tokyo Electron under pressure. Beijing warns of countermeasures, with rare earth limits among the options. 🌏\n\nAt AI Parabellum, we think the real story is what comes next: how strictly the Commerce Department writes and enforces these rules over the coming year.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #ChipExport #Nvidia #ExportControls #USChina #ASML #TokyoElectron #Semiconductors #RareEarths",
+  "post_caption": "China chip sales now face hard limits under US law, no presidential signature needed.\n\nLicenses, a 50% shipment cap and pressure on ASML and Tokyo Electron are the core pieces. The Commerce Department's rules over the next year will decide how much bite it has.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #ChipExport #Nvidia #ExportControls #USChina #ASML #TokyoElectron #Semiconductors #RareEarths",
+  "seed": 365,
+  "date": "Jan 2, 2027",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/us-ai-chip-export-law-takes-effect-unsigned/"
+}

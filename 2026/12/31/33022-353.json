@@ -1,0 +1,26 @@
+{
+  "title": "OpenAI Quietly Launches Public Ads Library for ChatGPT",
+  "highlight": "Public Ads Library",
+  "dek": "Anyone can look up ChatGPT ads shown in Europe and Brazil, plus a free API.",
+  "facts": [
+    {
+      "value": "Free",
+      "label": "Read-only API, ID check via Persona"
+    },
+    {
+      "value": "Jan 2027",
+      "label": "EU DSA deadline for extra duties"
+    },
+    {
+      "value": "48 hours",
+      "label": "To report a compromised API key"
+    }
+  ],
+  "caption": "Who is paying to reach you inside ChatGPT? You can now look it up 👀\n\nOpenAI has quietly posted an Ads Library, a searchable public record of ChatGPT ads served in the European Economic Area and Brazil. No account is needed to browse ad content, advertiser details and run dates. A free, read-only API is also available, though it requires sign-in, an application and identity verification through Persona.\n\nThe timing points to the EU's Digital Services Act. ChatGPT was designated a very large online search engine, and a public ad repository is one of the obligations. OpenAI also opened new routes for EU researchers to study ChatGPT search citations and data.\n\nWe at AI Parabellum noticed there was no formal announcement yet, so details may change. For marketers, advertisers and researchers, it's a new window into how ads in ChatGPT work.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #ChatGPT #ChatGPTAds #DigitalServicesAct #AdTransparency #EUregulation #DigitalMarketing",
+  "post_caption": "ChatGPT ads in Europe and Brazil are now public record. OpenAI's new Ads Library lets anyone search ad content and advertisers for free, with a read-only API for deeper research.\n\nPrivate conversations and viewing histories stay hidden, and US ads aren't covered for now.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #ChatGPT #ChatGPTAds #DigitalServicesAct #AdTransparency #EUregulation #DigitalMarketing",
+  "seed": 353,
+  "date": "Dec 31, 2026",
+  "seconds": 19,
+  "cover_ms": 5090,
+  "link": "https://aiparabellum.com/openai-ads-library-chatgpt-ads-europe-brazil/"
+}

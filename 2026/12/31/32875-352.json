@@ -1,0 +1,26 @@
+{
+  "title": "Anthropic Makes Security Its Top Priority for 2027 After Foiled Hacks",
+  "highlight": "Security",
+  "dek": "Dario Amodei says stronger defenses are worth slower Claude development.",
+  "facts": [
+    {
+      "value": "Dec 30",
+      "label": "Amodei announces the security push on X"
+    },
+    {
+      "value": "January",
+      "label": "When the security emphasis ramps up"
+    },
+    {
+      "value": "Feb 9",
+      "label": "House AI hearing Amodei is expected at"
+    }
+  ],
+  "caption": "Anthropic just told the world it would rather slow down Claude than risk getting hacked. 🔒\n\nCEO Dario Amodei says security will be the company's top priority in 2027, and he confirmed Anthropic was not compromised by this week's attacks. The news landed a day after Google revealed an intruder copied code from two Gemini models. Anthropic has already been moving some of its best capabilities staff to security, and that shift grows in January.\n\nWhy it matters: training a frontier model costs a fortune, and a thief could skip all of it and strip out the safety limits. Amodei wants the whole AI industry to make the same move and backs laws tying research computing power to clear security standards.\n\nNo specific model delay was announced, and there's no budget or headcount yet. We're following how this plays out at AI Parabellum.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #DarioAmodei #Cybersecurity #AISecurity #Gemini #Google #AIPolicy",
+  "post_caption": "An AI lead means nothing if your models can be stolen. That's the argument behind Dario Amodei's pledge to put security first at Anthropic in 2027, even at the cost of slower Claude releases.\n\nAnthropic says it fended off this week's break-in attempts, while Google confirmed Gemini code was taken. Claude users don't need to act, but watch out for phishing emails about AI company hacks.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #DarioAmodei #Cybersecurity #AISecurity #Gemini #Google #AIPolicy",
+  "seed": 352,
+  "date": "Dec 31, 2026",
+  "seconds": 19,
+  "cover_ms": 5480,
+  "link": "https://aiparabellum.com/anthropic-makes-security-top-priority-2027-amodei/"
+}

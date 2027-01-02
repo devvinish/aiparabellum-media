@@ -1,0 +1,26 @@
+{
+  "title": "OpenAI Claims Unforced Navier-Stokes Blowup Proof",
+  "highlight": "Navier-Stokes Blowup",
+  "dek": "AI-written papers dropped Dec 31, with no peer review or Lean check yet.",
+  "facts": [
+    {
+      "value": "$1M",
+      "label": "Clay Millennium Prize at stake"
+    },
+    {
+      "value": "5 papers",
+      "label": "In the unforced Navier-Stokes series"
+    },
+    {
+      "value": "~3 hours",
+      "label": "Average ChatGPT Pro compute per result"
+    }
+  ],
+  "caption": "OpenAI says its AI just cracked one of math's $1 million Millennium Prize Problems. Read that as a claim, not a fact. 🧮\n\nOn December 31, OpenAI added a batch of AI-written papers to its public GitHub math repo. The headline: a five-paper series claiming smooth 3D fluid flow governed by the Navier-Stokes equations can blow up in finite time, with no outside force. The same drop claims a proof of the Grand Riemann Hypothesis and says both forms of cosmic censorship in general relativity fail.\n\nThe catch: none of it is peer reviewed, and the changelog mentions no Lean formalization. OpenAI itself calls the manuscripts raw research data from an unreleased internal model, and the AI math race with Anthropic and Google is heating up fast.\n\nWe're tracking it at AI Parabellum. Until mathematicians check the key steps, the fair line is: OpenAI says it solved these problems, not that they're solved.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #NavierStokes #MillenniumPrize #RiemannHypothesis #AIMath #ChatGPTPro #Mathematics #LeanProver",
+  "post_caption": "A New Year's Eve math drop with very big claims: unforced Navier-Stokes blowup, the Grand Riemann Hypothesis and broken cosmic censorship, all from an unreleased OpenAI model.\n\nNo peer review and no machine-checked proofs yet, so treat the \"AI solved it\" headlines with care while experts dig in.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #OpenAI #NavierStokes #MillenniumPrize #RiemannHypothesis #AIMath #ChatGPTPro #Mathematics #LeanProver",
+  "seed": 360,
+  "date": "Dec 31, 2026",
+  "seconds": 19,
+  "cover_ms": 4830,
+  "link": "https://aiparabellum.com/openai-claims-unforced-navier-stokes-blowup-math-repo/"
+}

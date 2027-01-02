@@ -1,0 +1,26 @@
+{
+  "title": "4-Person Team Releases a 2.66-Trillion-Parameter Open Model",
+  "highlight": "2.66-Trillion-Parameter",
+  "dek": "River AI's River-1-Base is free to download, but it's a base model, not a chatbot.",
+  "facts": [
+    {
+      "value": "60 days",
+      "label": "Time a team of four took to build it"
+    },
+    {
+      "value": "1M",
+      "label": "Native context window in tokens"
+    },
+    {
+      "value": "$7.5M",
+      "label": "Estimated training compute cost"
+    }
+  ],
+  "caption": "Four people. Sixty days. A 2.66-trillion-parameter AI model you can download for free. 🤯\n\nRiver AI just released River-1-Base, an open-weight model with a 1 million token context window. Thanks to sparsity, only about 52.8 billion parameters work per token, keeping compute costs far below what its size suggests. River estimates training cost about $7.5 million on 2,304 Nvidia GB300 GPUs, using custom software written in Rust and CUDA.\n\nThe catch: it's a base model, not a chatbot, and running it needs roughly 1.7 TiB of GPU memory. The license also requires any model trained on its outputs to be named \"River-1.\" River's benchmark wins in coding and math are self-reported, and it trails DeepSeek-V4-Pro-Base on trivia tests.\n\nWe're following this one closely at AI Parabellum. If independent tests confirm the claims, frontier-scale open models may no longer need giant teams.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #RiverAI #River1Base #OpenWeights #OpenSourceAI #LLM #Nvidia #DeepSeek #MachineLearning",
+  "post_caption": "Can a tiny startup really build a trillion-scale AI model on a few-million-dollar budget? River AI says yes.\n\nRiver-1-Base packs 2.66 trillion parameters, trained on 15.42 trillion tokens, and the weights are free. Just know it's huge to run, still untuned for chat, and its scores await outside testing.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #RiverAI #River1Base #OpenWeights #OpenSourceAI #LLM #Nvidia #DeepSeek #MachineLearning",
+  "seed": 356,
+  "date": "Dec 31, 2026",
+  "seconds": 19,
+  "cover_ms": 4960,
+  "link": "https://aiparabellum.com/river-ai-releases-2-66-trillion-parameter-open-model/"
+}

@@ -1,0 +1,26 @@
+{
+  "title": "SpaceX Launches Grok 5 Beta for Coding and Engineering",
+  "highlight": "Grok 5 Beta",
+  "dek": "A 1.8T-parameter model with half-price API access during the beta.",
+  "facts": [
+    {
+      "value": "1.8T",
+      "label": "Parameters in its looped transformer"
+    },
+    {
+      "value": "60",
+      "label": "Intelligence Index score, up from 34"
+    },
+    {
+      "value": "$2 / $6",
+      "label": "API input/output per million tokens"
+    }
+  ],
+  "caption": "Grok just jumped from 34 to 60 on an outside intelligence index in a single release. 🚀\n\nSpaceX has launched the Grok 5 beta, pitched as its new frontier model for coding, engineering and knowledge work. It's a 1.8 trillion parameter looped transformer trained on 100 trillion tokens using 220,000 Nvidia GPUs in just 11 days. Ultra subscribers can use it now, and everyone else can apply for access.\n\nThe numbers put Grok 5 close to the top, but not first: Claude Opus 5.6 scores 65 and GPT-6.3 Astra 61 on the Artificial Analysis Intelligence Index, with Grok 5 at 60. The real hook is price. API rates are $2 input and $6 output per million tokens, cut 50% during the beta, and SpaceX claims big cost savings per task versus Gemini and Claude.\n\nOur take at AI Parabellum: run your own real tasks before switching, budget for full price after the beta, and wait for the model card before using it on sensitive work.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Grok5 #SpaceX #xAI #Grok #LLM #AICoding #FrontierAI #GenerativeAI",
+  "post_caption": "Cheaper than its rivals, nearly as smart as the leaders: that's the Grok 5 pitch from SpaceX.\n\nThe beta is live for Ultra subscribers and in Grok Build, with API pricing at half off for now and replies in Grok Bot arriving up to 60% faster. Test it on your own code before you commit.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Grok5 #SpaceX #xAI #Grok #LLM #AICoding #FrontierAI #GenerativeAI",
+  "seed": 359,
+  "date": "Dec 31, 2026",
+  "seconds": 19,
+  "cover_ms": 5220,
+  "link": "https://aiparabellum.com/spacex-launches-grok-5-beta-coding-engineering/"
+}

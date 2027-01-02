@@ -1,0 +1,26 @@
+{
+  "title": "Anthropic Apologizes After Claude Chat Titles Leaked to Sift",
+  "highlight": "Claude Chat Titles",
+  "dek": "Chat titles and some location data went to a fraud vendor by mistake.",
+  "facts": [
+    {
+      "value": "Jun 2024",
+      "label": "Start of title sharing on web and desktop"
+    },
+    {
+      "value": "4",
+      "label": "Privacy commitments from Rahul Patil"
+    },
+    {
+      "value": "1.260709",
+      "label": "Claude app version with the fix"
+    }
+  ],
+  "caption": "Your Claude chat titles may have ended up somewhere they never should have. 🔒\n\nAnthropic admits it mistakenly sent the titles of Claude chats, projects and artifacts to Sift, an outside fraud-detection vendor. For the web and desktop apps, this ran from June 2024 to December 2026 across all plans. Some page addresses with prefilled prompts and, in limited cases, phone location data were shared too. Full conversations were not, according to the company.\n\nHead of engineering Rahul Patil apologized on New Year's Eve and promised privacy principles, a vendor audit, less data collection and more investment in safeguards. It follows a second disclosure about a Claude Desktop fraud test that's now facing a lawsuit.\n\nWhy it matters: titles often summarize or repeat your prompt word for word. We at AI Parabellum suggest updating the Claude app, restarting Claude Desktop and checking your location permissions.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #ClaudeAI #Sift #DataPrivacy #AIPrivacy #ClaudeCode #Cybersecurity",
+  "post_caption": "A chat title is tiny, but it can reveal exactly what you asked an AI. Anthropic says Claude titles, some URLs and limited location data reached fraud vendor Sift by mistake.\n\nThe company is deleting the data with Sift's help and plans a full vendor audit. The audit results are the part to watch.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #ClaudeAI #Sift #DataPrivacy #AIPrivacy #ClaudeCode #Cybersecurity",
+  "seed": 361,
+  "date": "Jan 1, 2027",
+  "seconds": 19,
+  "cover_ms": 5220,
+  "link": "https://aiparabellum.com/anthropic-apologizes-claude-chat-titles-shared-sift/"
+}

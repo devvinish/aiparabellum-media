@@ -1,0 +1,26 @@
+{
+  "title": "Claude Users Sue Anthropic Over Hidden Umber Finch Device Checks",
+  "highlight": "Umber Finch",
+  "dek": "A proposed class action says Claude Desktop inspected PCs without consent.",
+  "facts": [
+    {
+      "value": "$5M+",
+      "label": "Amount the plaintiffs say is at stake"
+    },
+    {
+      "value": "11",
+      "label": "Legal claims under CA, TX and MI law"
+    },
+    {
+      "value": "<10%",
+      "label": "Desktop accounts reached by the test"
+    }
+  ],
+  "caption": "Your AI assistant may have been checking out your computer. 👀\n\nTwo Claude subscribers filed a proposed class action against Anthropic on December 30 in federal court in San Francisco. They say a hidden test called Umber Finch, added to the Claude Desktop app through routine updates, collected hardware IDs, security settings, VPN use and more without asking users first. The 56-page complaint calls it spyware and lists 11 claims, including invasion of privacy and unauthorized computer access.\n\nAnthropic says the test ran December 15 to 27, reached fewer than 10% of desktop accounts, never read chats or files, and was meant to fight fake accounts and abuse. It admits the code was broader than needed, has switched it off and is deleting the data. These are allegations only; no court has ruled.\n\nAt AI Parabellum, we think this is a wake-up call: desktop AI apps get deep access, so update Claude Desktop and check what your tools can reach.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #ClaudeDesktop #UmberFinch #ClassAction #DataPrivacy #AIPrivacy #TechLawsuit",
+  "post_caption": "Anthropic now faces a privacy lawsuit over a Claude Desktop test it already pulled.\n\nThe complaint says Umber Finch fingerprinted users' machines without consent and puts more than $5 million at stake. Anthropic says the check was an anti-abuse experiment and the data is being deleted. Update your app and treat the claims as unproven for now.\n\n📰 Full story on AIParabellum.com (link in bio)\n👉 Follow @aiparabellum for daily AI news\n\n#AIParabellum #AINews #Anthropic #Claude #ClaudeDesktop #UmberFinch #ClassAction #DataPrivacy #AIPrivacy #TechLawsuit",
+  "seed": 354,
+  "date": "Dec 31, 2026",
+  "seconds": 19,
+  "cover_ms": 5350,
+  "link": "https://aiparabellum.com/claude-users-sue-anthropic-umber-finch-device-checks/"
+}
